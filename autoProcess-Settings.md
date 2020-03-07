@@ -39,17 +39,29 @@
 |tag-language||`lang`|Tag language|
 |download-artwork|`str`|poster|Download artwork and embed in media. `poster`, `thumb`, `True`, `False` are valid options|
 
+## Video
+|Key|Type|Default|Description|
+|---|---|---|---|
+|codec|`csv`|h264, x264|Approved video codecs. Codecs not on this list are converted to the first codec on the list|
+|bitrate|`int`|0|Maximum bitrate for video in Kb. Values above this range will be down sampled. 0 for no limit
+|crf|`int`|-1|CRF value, -1 to disable|
+|crf-profiles|`csv`||Specify custom quality profiles based on input bitrate. Format is `source_bitrate:CRF:maxrate:bufsize`. Multiple profiles may be specified. If the source file's bitrate is greater than the `source_bitrate` that quality profile will be used. Example setting `0:17:4.5M:12M,4100:21:8M:24M,8000:23:10M:30M`. With this setting if a video file with a bitrate of 5000 was used, the profile `4100:21:8M;24M` would be used resulting in a CRF of 21, maxrate of 8M, and bufsize of 24M. These profiles override the simple single `video-crf` and `video-bitrate` setting|
+|max-width|`int`||Maximum video width, videos larger will be down sized|
+|profile|`str`||Video profile|
+|max-level|`float`|Maximum video level, videos above will be down sampled. Format example is `4.1`|
+|pix-fmt|`csv`||Supported pix-fmt list. Formats not on this list are be converted to the first format on the list|
 
-        'Video': {
-            'codec': 'h264, x264',
-            'bitrate': 0,
-            'crf': -1,
-            'crf-profiles': '',
-            'max-width': 0,
-            'profile': '',
-            'max-level': 0,
-            'pix-fmt': '',
-        },
+## Audio
+|Key|Type|Default|Description|
+|---|---|---|---|
+|codec|`csv`|ac3|Approved audio codecs. Codecs not on this list are converted to the first codec on the list|
+|languages|`csv`||Approved audio stream languages. Languages not on this list will not be used. Leave blank to approve all languages|
+|default-language|`str`||If audio stream language is undefined, assumed this language|
+|channel-bitrate|`int`|256|Bitrate of audio stream per channel. Multiple by number of channels to get stream bitrate. Use 0 to attempt to guess based on source bitrate|
+|max-channels|`int`|0|Maximum number of audio channels per stream. Streams with more channels will be down sampled|
+|prefer-more-channels|`bool`|True|When sorting audio streams, prefer higher channel counts|
+|filter|`str`||FFMpeg audio filter. Setting this will not allow copying audio streams|
+
         'Audio': {
             'codec': 'ac3',
             'languages': '',
