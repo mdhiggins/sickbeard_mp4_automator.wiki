@@ -15,8 +15,13 @@ Python 3 preferred, though Python 2 should be compatible. Future updates are not
 - `subliminal`
 - `stevedore` (this will be automatically installed with subliminal)
 - `dateutil` (this will be automatically installed with subliminal)
-- `deluge-client`
 - `qtfaststart`
+
+Deluge
+- `deluge-client`
+- `gevent`
+
+qBittorrent
 - `python-qbittorrent`
 
 ### Setup Tools
