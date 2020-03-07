@@ -92,113 +92,134 @@
 |embed-only-internal-subs|`bool`|False|Limit embedding subtitles to only subs embedded in the source video|
 |attachment-codec|`csv`||Approved codecs for attachments. Useful for fonts included with source video|
 
+## Sonarr
+|Key|Type|Default|Description|
+|---|---|---|---|
+|host|`str`|localhost|Host|
+|port|`int`|localhost|Post|
+|apikey|`str`|localhost|API key|
+|ssl|`bool`|localhost|SSL|
+|webroot|`str`|localhost|webroot|
 
-        'Sonarr': {
-            'host': 'localhost',
-            'port': 8989,
-            'apikey': '',
-            'ssl': False,
-            'webroot': '',
-        },
-        'Radarr': {
-            'host': 'localhost',
-            'port': 7878,
-            'apikey': '',
-            'ssl': False,
-            'webroot': ''
-        },
-        'Sickbeard': {
-            'host': 'localhost',
-            'port': 8081,
-            'ssl': False,
-            'apikey': '',
-            'webroot': '',
-            'username': '',
-            'password': '',
-        },
-        'Sickrage': {
-            'host': 'localhost',
-            'port': 8081,
-            'ssl': False,
-            'apikey': '',
-            'webroot': '',
-            'username': '',
-            'password': '',
-        },
-        'CouchPotato': {
-            'host': 'localhost',
-            'port': 5050,
-            'username': '',
-            'password': '',
-            'apikey': '',
-            'delay': 65,
-            'method': 'renamer',
-            'delete-failed': False,
-            'ssl': False,
-            'webroot': '',
-        },
-        'SABNZBD': {
-            'convert': True,
-            'sickbeard-category': 'sickbeard',
-            'sickrage-category': 'sickrage',
-            'couchpotato-category': 'couchpotato',
-            'sonarr-category': 'sonarr',
-            'radarr-category': 'radarr',
-            'bypass-category': 'bypass',
-            'output-directory': None,
-        },
-        'Deluge': {
-            'couchpotato-label': 'couchpotato',
-            'sickbeard-label': 'sickbeard',
-            'sickrage-label': 'sickrage',
-            'sonarr-label': 'sonarr',
-            'radarr-label': 'radarr',
-            'bypass-label': 'bypass',
-            'convert': True,
-            'host': 'localhost',
-            'port': 58846,
-            'username': '',
-            'password': '',
-            'output-directory': None,
-            'remove': False,
-        },
-        'qBittorrent': {
-            'couchpotato-label': 'couchpotato',
-            'sickbeard-label': 'sickbeard',
-            'sickrage-label': 'sickrage',
-            'sonarr-label': 'sonarr',
-            'radarr-label': 'radarr',
-            'bypass-label': 'bypass',
-            'convert': True,
-            'action-before': '',
-            'action-after': '',
-            'host': 'localhost',
-            'port': 8080,
-            'ssl': False,
-            'username': '',
-            'password': '',
-            'output-directory': ''
-        },
-        'uTorrent': {
-            'couchpotato-label': 'couchpotato',
-            'sickbeard-label': 'sickbeard',
-            'sickrage-label': 'sickrage',
-            'sonarr-label': 'sonarr',
-            'radarr-label': 'radarr',
-            'bypass-label': 'bypass',
-            'convert': True,
-            'webui': False,
-            'action-before': 'stop',
-            'action-after': 'removedata',
-            'host': 'localhost',
-            'ssl': False,
-            'port': 8080,
-            'username': '',
-            'password': '',
-            'output-directory': '',
-        },
-        'Plex': {
-            'host': 'localhost',
-            'port': 32400,
-            'refresh': True,
-            'token': '',
+## Radarr
+|Key|Type|Default|Description|
+|---|---|---|---|
+|host|`str`|localhost|Host|
+|port|`int`|localhost|Port|
+|apikey|`str`|localhost|API key|
+|ssl|`bool`|localhost|SSL|
+|webroot|`str`|localhost|Webroot|
+
+## Sickbeard
+|Key|Type|Default|Description|
+|---|---|---|---|
+|host|`str`|localhost|Host|
+|port|`int`|8081|Port|
+|apikey|`str`||API key|
+|ssl|`bool`|False|SSL|
+|webroot|`str`||Webroot|
+|username|`str`||Username|
+|password|`str`||Password|
+
+## Sickrage
+|Key|Type|Default|Description|
+|---|---|---|---|
+|host|`str`|localhost|Host|
+|port|`int`|8081|Port|
+|apikey|`str`||API key|
+|ssl|`bool`|False|SSL|
+|webroot|`str`||Webroot|
+|username|`str`||Username|
+|password|`str`||Password|
+
+## CouchPotato
+|Key|Type|Default|Description|
+|---|---|---|---|
+|host|`str`|localhost|Host|
+|port|`int`|5050|Port|
+|apikey|`str`||API key|
+|ssl|`bool`|False|SSL|
+|webroot|`str`||Webroot|
+|username|`str`||Username|
+|password|`str`||Password|
+|delay|`int`|65|Delay|
+|method|`str`|renamer|CP Method|
+
+## SABNZBD
+|Key|Type|Default|Description|
+|---|---|---|---|
+|convert|`bool`|True|Convert video files as part of post SAB processing|
+|sickbeard-category|`str`|sickbeard|Category that will be passed back to Sickbeard|
+|sickrage-category|`str`|sickrage|Category that will be passed back to Sickrage|
+|couchpotato-category|`str`|sickbeard|Category that will be passed back to Couch Potato|
+|sonarr-category|`str`|sonarr|Category that will be passed back to Sonarr|
+|radarr-category|`str`|radarr|Category that will be passed back to Radarr|
+|bypass-category|`str`|bypass|Category that will not be passed back but can still be converted|
+|output-directory|`str`||Custom output directory for SAB|
+
+## Deluge
+|Key|Type|Default|Description|
+|---|---|---|---|
+|convert|`bool`|True|Convert video files as part of post Deluge processing|
+|sickbeard-label|`str`|sickbeard|Label that will be passed back to Sickbeard|
+|sickrage-label|`str`|sickrage|Label that will be passed back to Sickrage|
+|couchpotato-label|`str`|sickbeard|Label that will be passed back to Couch Potato|
+|sonarr-label|`str`|sonarr|Label that will be passed back to Sonarr|
+|radarr-label|`str`|radarr|Label that will be passed back to Radarr|
+|bypass-label|`str`|bypass|Label that will not be passed back but can still be converted|
+|output-directory|`str`||Custom output directory for Deluge|
+|host|`str`|localhost|Host|
+|port|`int`|58846|Port|
+|apikey|`str`||API key|
+|ssl|`bool`|False|SSL|
+|username|`str`||Deluge username found in `auth` file|
+|password|`str`||Deluge password found in `auth` file|
+|remove|`bool`|False|Remove torrent after processing|
+
+## qBittorrent
+|Key|Type|Default|Description|
+|---|---|---|---|
+|convert|`bool`|True|Convert video files as part of post Deluge processing|
+|sickbeard-label|`str`|sickbeard|Label that will be passed back to Sickbeard|
+|sickrage-label|`str`|sickrage|Label that will be passed back to Sickrage|
+|couchpotato-label|`str`|sickbeard|Label that will be passed back to Couch Potato|
+|sonarr-label|`str`|sonarr|Label that will be passed back to Sonarr|
+|radarr-label|`str`|radarr|Label that will be passed back to Radarr|
+|bypass-label|`str`|bypass|Label that will not be passed back but can still be converted|
+|output-directory|`str`||Custom output directory for Deluge|
+|host|`str`|localhost|Host|
+|port|`int`|58846|Port|
+|apikey|`str`||API key|
+|ssl|`bool`|False|SSL|
+|username|`str`||Username|
+|password|`str`||Password|
+|action-before|`str`||Valid options pause|
+|action-after|`str`||Valid options resume/delete/deletedata|
+
+## uTorrent
+|Key|Type|Default|Description|
+|---|---|---|---|
+|convert|`bool`|True|Convert video files as part of post Deluge processing|
+|sickbeard-label|`str`|sickbeard|Label that will be passed back to Sickbeard|
+|sickrage-label|`str`|sickrage|Label that will be passed back to Sickrage|
+|couchpotato-label|`str`|sickbeard|Label that will be passed back to Couch Potato|
+|sonarr-label|`str`|sonarr|Label that will be passed back to Sonarr|
+|radarr-label|`str`|radarr|Label that will be passed back to Radarr|
+|bypass-label|`str`|bypass|Label that will not be passed back but can still be converted|
+|output-directory|`str`||Custom output directory for Deluge|
+|host|`str`|localhost|Host|
+|port|`int`|58846|Port|
+|apikey|`str`||API key|
+|ssl|`bool`|False|SSL|
+|username|`str`||WebUI username|
+|password|`str`||WebUI password|
+|webui|`bool`|False|Enabled WebUI allowing script to change the state of torrents|
+|action-before|`str`||Valid options `stop`/`pause`|
+|action-after|`str`||Valid options `start`/`stop`/`pause`/`unpause`/`remove`/`removedata`|
+
+## Plex
+|Key|Type|Default|Description|
+|---|---|---|---|
+|host|`str`|localhost|Host|
+|port|`int`|32400|Port|
+|token|`str`||Plex Home Token|
