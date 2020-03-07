@@ -1,4 +1,5 @@
 # Configuration Options for autoProcess.ini
+Below are the plethora of options available in autoProcess.ini to customize your media automation V2. V1 configurations had a single MP4 section instead of separate Video, Audio, Universal Audio, Subtitle, and Metadata sections and individual options were slightly different. The script will automatically attempt to migrate V1 to V2.
 
 ## Converter
 |Key|Type|Default|Description|
@@ -68,6 +69,7 @@
 |ignore-truehd|`csv`|mp4, m4v|Ignore trueHD audio streams for specific containers. Not supported in MP4 containers|
 
 ## Universal Audio
+Use these settings create an additional high-compatibility stereo audio stream from more complex audio streams
 |Key|Type|Default|Description|
 |---|---|---|---|
 |codec|`csv`|ac3|Approved audio codecs. Codecs not on this list are converted to the first codec on the list|
