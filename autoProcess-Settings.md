@@ -6,8 +6,8 @@ Below are the plethora of options available in autoProcess.ini to customize your
 |---|---|---|---|
 |ffmpeg|`str`|ffmpeg|Path to FFMpeg executable |
 |ffprobe|`str`|ffmpeg|Path to FFProbe executable |
-|threads|`int`|0|FFMpeg threads, corresponds to `-threads` parameter|
-|hwaccels|`csv`|dxva2, cuvid, qsv, d3d11va|Approved FFMpeg hardware accelerators. Ignored if they are unavailable in the build of FFMpeg being used|
+|threads|`int`|0|FFMpeg threads, corresponds to `threads` parameter|
+|hwaccels|`csv`|dxva2, cuvid, qsv, d3d11va|Approved FFMpeg hardware accelerator encoders `hwaccels`. Ignored if they are unavailable in the build of FFMpeg being used|
 |hwaccel-decoders|`csv`|h264_cuvid, mjpeg_cuvid, mpeg1_cuvid, mpeg2_cuvid, mpeg4_cuvid, vc1_cuvid, hevc_qsv, h264_qsv|Approved FFMpeg hardware decoders. Ignored if hwaccel isn't found or unavailable in the build of FFMpeg being used|
 |output-directory|`str`||Optional directory where created files are generated|
 |output-format|`str`|mp4|Wrapped format corresponding to `-f` in FFMpeg|
