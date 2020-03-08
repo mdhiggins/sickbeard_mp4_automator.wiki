@@ -98,19 +98,19 @@ Use these settings create an additional high-compatibility stereo audio stream f
 |Key|Type|Default|Description|
 |---|---|---|---|
 |host|`str`|localhost|Host|
-|port|`int`|localhost|Post|
-|apikey|`str`|localhost|API key|
-|ssl|`bool`|localhost|SSL|
-|webroot|`str`|localhost|webroot|
+|port|`int`|8989|Post|
+|apikey|`str`||API key|
+|ssl|`bool`|False|SSL|
+|webroot|`str`||webroot|
 
 ## Radarr
 |Key|Type|Default|Description|
 |---|---|---|---|
 |host|`str`|localhost|Host|
-|port|`int`|localhost|Port|
-|apikey|`str`|localhost|API key|
-|ssl|`bool`|localhost|SSL|
-|webroot|`str`|localhost|Webroot|
+|port|`int`|7878|Port|
+|apikey|`str`||API key|
+|ssl|`bool`|False|SSL|
+|webroot|`str`||Webroot|
 
 ## Sickbeard
 |Key|Type|Default|Description|
