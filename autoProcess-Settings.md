@@ -1,6 +1,9 @@
 # Configuration Options for autoProcess.ini
 Below are the plethora of options available in autoProcess.ini to customize your media automation V2. V1 configurations had a single MP4 section instead of separate Video, Audio, Universal Audio, Subtitle, and Metadata sections and individual options were slightly different. The script will automatically attempt to migrate V1 to V2.
 
+## Location
+./sma/config/autoProcess.ini
+
 ## Converter
 |Key|Type|Default|Description|
 |---|---|---|---|
