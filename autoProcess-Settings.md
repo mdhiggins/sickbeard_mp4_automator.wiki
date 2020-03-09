@@ -4,13 +4,13 @@ Below are the plethora of options available in autoProcess.ini to customize your
 ## Converter
 |Key|Type|Default|Description|
 |---|---|---|---|
-|ffmpeg|`str`|ffmpeg|Path to FFMpeg executable |
-|ffprobe|`str`|ffmpeg|Path to FFProbe executable |
+|ffmpeg|`str`|ffmpeg|Path to FFmpeg executable |
+|ffprobe|`str`|ffmpeg|Path to FFprobe executable |
 |threads|`int`|0|FFMpeg threads, corresponds to `threads` parameter|
-|hwaccels|`csv`|dxva2, cuvid, qsv, d3d11va|Approved FFMpeg hardware accelerator encoders `hwaccels`. Ignored if they are unavailable in the build of FFMpeg being used|
-|hwaccel-decoders|`csv`|h264_cuvid, mjpeg_cuvid, mpeg1_cuvid, mpeg2_cuvid, mpeg4_cuvid, vc1_cuvid, hevc_qsv, h264_qsv|Approved FFMpeg hardware decoders. Ignored if hwaccel isn't found or unavailable in the build of FFMpeg being used|
+|hwaccels|`csv`|dxva2, cuvid, qsv, d3d11va|Approved FFmpeg hardware accelerator encoders `hwaccels`. Ignored if they are unavailable in the build of FFmpeg being used|
+|hwaccel-decoders|`csv`|h264_cuvid, mjpeg_cuvid, mpeg1_cuvid, mpeg2_cuvid, mpeg4_cuvid, vc1_cuvid, hevc_qsv, h264_qsv|Approved FFmpeg hardware decoders. Ignored if hwaccel isn't found or unavailable in the build of FFmpeg being used|
 |output-directory|`str`||Optional directory where created files are generated|
-|output-format|`str`|mp4|Wrapped format corresponding to `-f` in FFMpeg|
+|output-format|`str`|mp4|Wrapped format corresponding to `-f` in FFmpeg|
 |output-extension|`str`|mp4|File extension for created media|
 |temp-extension|`str`||Temporary extension used while files are in process. Useful to prevent files from being scanned prematurely by outside software|
 |ignored-extensions|`csv`|nfo, ds_store|Extensions to ignore during directory scans. Can be used for formats like `avi` or trash files|
@@ -21,8 +21,8 @@ Below are the plethora of options available in autoProcess.ini to customize your
 |process-same-extensions|`bool`|False|Run files with the same input and output extensions through the conversion process. Tagging is not effected. If after options are generated all streams are `copy` conversion will be skipped. Use with caution alongside universal audio and audio copy-original as tracks will keep replicating|
 |force-convert|`bool`|False|Force conversion regardless of streams being in appropriate format|
 |post-process|`bool`|False|Run post process scripts|
-|preopts|`csv`||Additional comma separated FFMpeg options placed before main commands|
-|postopts|`csv`||Additional command separated FFMPeg options placed after main commands|
+|preopts|`csv`||Additional comma separated FFmpeg options placed before main commands|
+|postopts|`csv`||Additional command separated FFmpeg options placed after main commands|
 
 ## Permissions
 |Key|Type|Default|Description|
@@ -61,7 +61,7 @@ Below are the plethora of options available in autoProcess.ini to customize your
 |channel-bitrate|`int`|256|Bitrate of audio stream per channel. Multiple by number of channels to get stream bitrate. Use 0 to attempt to guess based on source bitrate|
 |max-channels|`int`|0|Maximum number of audio channels per stream. Streams with more channels will be down sampled|
 |prefer-more-channels|`bool`|True|When sorting audio streams, prefer higher channel counts|
-|filter|`str`||FFMpeg audio filter. Setting this will not allow copying audio streams|
+|filter|`str`||FFmpeg audio filter. Setting this will not allow copying audio streams|
 |sample-rates|`csv`||Approved audio sample rates, rates not on the approved list will be converted to the first rate on the list|
 |copy-original|`bool`|False|Always include a copy of the original audio stream|
 |first-stream-of-language|`bool`|False|Only include the first occurrence of an audio stream of language|
@@ -75,7 +75,7 @@ Use these settings create an additional high-compatibility stereo audio stream f
 |codec|`csv`|ac3|Approved audio codecs. Codecs not on this list are converted to the first codec on the list|
 |first-stream-only|`bool`|False|Only create a universal audio stream for the first audio stream encountered|
 |move-after|`bool`|False|Move universal audio stream after the source stream|
-|filter|`str`||FFMpeg audio filter. Setting this will not allow copying audio streams
+|filter|`str`||FFmpeg audio filter. Setting this will not allow copying audio streams
 
 ## Subtitle
 |Key|Type|Default|Description|
