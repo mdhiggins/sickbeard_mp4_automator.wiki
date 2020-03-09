@@ -49,7 +49,7 @@ Below are the plethora of options available in autoProcess.ini to customize your
 |crf-profiles|`csv`||Specify custom quality profiles based on input bitrate. Format is `source_bitrate:CRF:maxrate:bufsize`. Multiple profiles may be specified. If the source file's bitrate is greater than the `source_bitrate` that quality profile will be used. Example setting `0:17:4.5M:12M,4100:21:8M:24M,8000:23:10M:30M`. With this setting if a video file with a bitrate of 5000 was used, the profile `4100:21:8M;24M` would be used resulting in a CRF of 21, maxrate of 8M, and bufsize of 24M. These profiles override the simple single `video-crf` and `video-bitrate` setting|
 |max-width|`int`||Maximum video width, videos larger will be down sized|
 |profile|`str`||Video profile|
-|max-level|`float`|0|Maximum video level, videos above will be down sampled. Format example is `4.1`|
+|max-level|`float`|0.0|Maximum video level, videos above will be down sampled. Format example is `4.1`|
 |pix-fmt|`csv`||Supported pix-fmt list. Formats not on this list are be converted to the first format on the list|
 
 ## Audio
@@ -66,7 +66,7 @@ Below are the plethora of options available in autoProcess.ini to customize your
 |copy-original|`bool`|False|Always include a copy of the original audio stream|
 |first-stream-of-language|`bool`|False|Only include the first occurrence of an audio stream of language|
 |allow-language-relax|`bool`|False|If not valid audio languages are found, relax and include any languages|
-|ignore-truehd|`csv`|mp4, m4v|Ignore trueHD audio streams for specific containers. Not supported in MP4 containers|
+|ignore-truehd|`csv`|mp4, m4v|Ignore trueHD audio streams for specific extensions (Not supported in MP4 containers). Leave blank to disable|
 
 ## Universal Audio
 Use these settings create an additional high-compatibility stereo audio stream from more complex audio streams
