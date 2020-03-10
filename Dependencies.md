@@ -2,6 +2,10 @@
 Python 3 preferred, though Python 2 should be compatible. Future updates are not being actively tested against Python 2.
 - https://www.python.org/
 
+### Install using requirements.txt
+- `pip install setup/requirements.txt`
+- `pip install setup/requirements.txt`
+
 ### Install with `pip install <packagename>`
 
 - `setuptools`
