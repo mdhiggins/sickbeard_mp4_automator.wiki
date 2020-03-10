@@ -2,10 +2,10 @@
 Python 3 preferred, though Python 2 should be compatible. Future updates are not being actively tested against Python 2.
 - https://www.python.org/
 
-### Install using requirements.txt
-- `pip install setup/requirements.txt`
-- `pip install setup/requirements-deluge.txt`
-- `pip install setup/requirements-qbittorrent.txt`
+### Install using requirements.txt `pip install -r <path>`
+- `setup/requirements.txt`
+- `setup/requirements-deluge.txt`
+- `setup/requirements-qbittorrent.txt`
 
 ### Install with `pip install <packagename>`
 
