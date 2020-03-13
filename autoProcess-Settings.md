@@ -62,6 +62,8 @@ Below are the plethora of options available in autoProcess.ini to customize your
 |codec|`csv`|ac3|Approved audio codecs. Codecs not on this list are converted to the first codec on the list|
 |languages|`csv`||Approved audio stream languages. Languages not on this list will not be used. Leave blank to approve all languages|
 |default-language|`str`||If audio stream language is undefined, assumed this language|
+|first-stream-of-language|`bool`|False|Only include the first occurrence of an audio stream of language|
+|allow-language-relax|`bool`|False|If not valid audio languages are found, relax and include any languages|
 |channel-bitrate|`int`|256|Bitrate of audio stream per channel. Multiple by number of channels to get stream bitrate. Use 0 to attempt to guess based on source bitrate|
 |max-channels|`int`|0|Maximum number of audio channels per stream. Streams with more channels will be down sampled|
 |prefer-more-channels|`bool`|True|When sorting source audio streams, prefer higher channel counts|
@@ -69,8 +71,6 @@ Below are the plethora of options available in autoProcess.ini to customize your
 |filter|`str`||FFmpeg audio filter. Setting this will not allow copying audio streams|
 |sample-rates|`csv`||Approved audio sample rates, rates not on the approved list will be converted to the first rate on the list|
 |copy-original|`bool`|False|Always include a copy of the original audio stream|
-|first-stream-of-language|`bool`|False|Only include the first occurrence of an audio stream of language|
-|allow-language-relax|`bool`|False|If not valid audio languages are found, relax and include any languages|
 |ignore-truehd|`csv`|mp4, m4v|Ignore trueHD audio streams for specific extensions (Not supported in MP4 containers). Leave blank to disable|
 
 ## Universal Audio
@@ -89,6 +89,7 @@ Use these settings create an additional high-compatibility stereo audio stream f
 |codec-image-based|`csv`||Approved image-based subtitle codecs. Codecs not on this list are converted to the first codec on the list|
 |languages|`csv`||Approved subtitle stream languages. Languages not on this list will not be used. Leave blank to approve all languages|
 |default-language|`str`||If subtitle stream language is undefined, assumed this language|
+|first-stream-of-language|`bool`|False|Only include the first occurrence of a subtitle stream of language|
 |encoding|`str`||Subtitle encoding format|
 |burn-subtitles|`str`||Burns subtitles onto video stream. Valid parameters are `true` / `any`, `false`, `default`, `forced`, `default, forced`. If a valid subtitle for burning is found this will force the video stream to be encoded (cannot copy). Internal subtitles are prioritized over external subtitles. This feature does not support image based subtitle formats|
 |download-subs|`bool`|False|Attempt to download subtitles of your specified languages automatically using subliminal|
@@ -97,6 +98,7 @@ Use these settings create an additional high-compatibility stereo audio stream f
 |embed-subs|`bool`|True|Embeds text based subtitles in the output video. External subtitles in the same directory will embedded. If false subtitles will be extracted|
 |embed-image-subs|`bool`|False|Embed image based subtitles in the output video. Ensure you are using a container that supports image based subtitles|
 |embed-only-internal-subs|`bool`|False|Limit embedding subtitles to only subs embedded in the source video|
+|ignore-embedded-subs|`bool`|False|Ignore sub streams included in source file, external sources will still be processed|
 |attachment-codec|`csv`||Approved codecs for attachments. Useful for fonts included with source video|
 
 ## Sonarr
