@@ -97,9 +97,9 @@ Use these settings create an additional high-compatibility stereo audio stream f
 |download-providers|`csv`|Subliminal providers, leave blank to use default providers|
 |embed-subs|`bool`|True|Embeds text based subtitles in the output video. External subtitles in the same directory will embedded. If false subtitles will be extracted|
 |embed-image-subs|`bool`|False|Embed image based subtitles in the output video. Ensure you are using a container that supports image based subtitles|
-|embed-only-internal-subs|`bool`|False|Limit embedding subtitles to only subs embedded in the source video|
+|embed-only-internal-subs|`bool`|False|Limit embedding subtitles to only subs embedded in the source file|
 |ignore-embedded-subs|`bool`|False|Ignore sub streams included in source file, external sources will still be processed|
-|attachment-codec|`csv`||Approved codecs for attachments. Useful for fonts included with source video|
+|attachment-codec|`csv`||Approved codecs for attachments. Useful for fonts included with source file|
 
 ## Sonarr
 |Key|Type|Default|Description|
