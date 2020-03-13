@@ -63,7 +63,8 @@ Below are the plethora of options available in autoProcess.ini to customize your
 |default-language|`str`||If audio stream language is undefined, assumed this language|
 |channel-bitrate|`int`|256|Bitrate of audio stream per channel. Multiple by number of channels to get stream bitrate. Use 0 to attempt to guess based on source bitrate|
 |max-channels|`int`|0|Maximum number of audio channels per stream. Streams with more channels will be down sampled|
-|prefer-more-channels|`bool`|True|When sorting audio streams, prefer higher channel counts|
+|prefer-more-channels|`bool`|True|When sorting source audio streams, prefer higher channel counts|
+|default-more-channels|`bool`|True|When setting default audio stream, prefer higher channel counts|
 |filter|`str`||FFmpeg audio filter. Setting this will not allow copying audio streams|
 |sample-rates|`csv`||Approved audio sample rates, rates not on the approved list will be converted to the first rate on the list|
 |copy-original|`bool`|False|Always include a copy of the original audio stream|
