@@ -42,6 +42,7 @@ Below are the plethora of options available in autoProcess.ini to customize your
 |tag|`bool`|True|Tag files with metadata from TMDB. MP4 only|
 |tag-language||`lang`|Tag language|
 |download-artwork|`str`|poster|Download artwork and embed in media. `poster`, `thumb`, `True`, `False` are valid options|
+|preserve-source-disposition|`bool`|True|Maintain disposition elements from source file, set False to have the script set defaults based on sorting and preferences|
 
 ## Video
 |Key|Type|Default|Description|
