@@ -6,6 +6,7 @@ Below are the plethora of options available in autoProcess.ini to customize your
 
 ## Sample
 `./setup/autoProcess.ini.sample`
+
 Copy and rename the sample to the config folder or a default config will be created on first launch
 
 ## Converter
