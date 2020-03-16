@@ -70,6 +70,7 @@ Copy and rename the sample to the config folder or a default config will be crea
 |first-stream-of-language|`bool`|False|Only include the first occurrence of an audio stream of language|
 |allow-language-relax|`bool`|False|If not valid audio languages are found, relax and include any languages|
 |channel-bitrate|`int`|128|Bitrate of audio stream per channel. Multiple by number of channels to get stream bitrate. Use 0 to attempt to guess based on source bitrate|
+|max-bitrate|`int`|0|Maximum audio stream bitrate regardless of channels. 0 for no limit|
 |max-channels|`int`|0|Maximum number of audio channels per stream. Streams with more channels will be down sampled|
 |prefer-more-channels|`bool`|True|When sorting source audio streams, prefer higher channel counts|
 |default-more-channels|`bool`|True|When setting default audio stream, prefer higher channel counts|
