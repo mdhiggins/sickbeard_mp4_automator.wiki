@@ -99,13 +99,15 @@ Use these settings create an additional high-compatibility stereo audio stream f
 |default-language|`str`||If subtitle stream language is undefined, assumed this language|
 |first-stream-of-language|`bool`|False|Only include the first occurrence of a subtitle stream of language|
 |encoding|`str`||Subtitle encoding format|
-|burn-subtitles|`str`||Burns subtitles onto video stream. Valid parameters are `true` / `any`, `false`, `default`, `forced`, `default, forced`. If a valid subtitle for burning is found this will force the video stream to be encoded (cannot copy). Internal subtitles are prioritized over external subtitles. This feature does not support image based subtitle formats|
+|burn-subtitles|`bool`||Burns subtitles onto video stream. Text-based codecs only|
+|burn-dispositions|`csv`|forced|List of require disposition values for subtitle stream to qualify for burning. Examples include forced or default. Leave blank for any disposition|
 |download-subs|`bool`|False|Attempt to download subtitles of your specified languages automatically using subliminal|
 |download-hearing-impaired-subs|`bool`|False|Download hearing impaired subtitles using subliminal|
 |download-providers|`csv`|Subliminal providers, leave blank to use default providers|
 |embed-subs|`bool`|True|Embeds text based subtitles in the output video. External subtitles in the same directory will embedded. If false subtitles will be extracted|
 |embed-image-subs|`bool`|False|Embed image based subtitles in the output video. Ensure you are using a container that supports image based subtitles|
 |embed-only-internal-subs|`bool`|False|Limit embedding subtitles to only subs embedded in the source file|
+|filename-dispositions|`csv`|forced|When ripping subtitles, include these dispositions in the filename if present|
 |ignore-embedded-subs|`bool`|False|Ignore sub streams included in source file, external sources will still be processed|
 |attachment-codec|`csv`||Approved codecs for attachments. Useful for fonts included with source file|
 
