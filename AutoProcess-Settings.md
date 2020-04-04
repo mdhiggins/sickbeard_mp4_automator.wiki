@@ -48,7 +48,7 @@ Copy and rename the sample to the config folder or a default config will be crea
 |tag|`bool`|True|Tag files with metadata from TMDB. MP4 only|
 |tag-language||`lang`|Tag language|
 |download-artwork|`str`|poster|Download artwork and embed in media. `poster`, `thumb`, `True`, `False` are valid options|
-|sanitize-disposition|`csv`||List of dispositions that will be ignored from the source file|
+|sanitize-disposition|`csv`||List of dispositions that will be ignored from the source file. Leave blank to preserve all disposition data|
 
 ## Video
 |Key|Type|Default|Description|
