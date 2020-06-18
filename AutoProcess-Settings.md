@@ -61,6 +61,15 @@ Copy and rename the sample to the config folder or a default config will be crea
 |profile|`str`||Video profile|
 |max-level|`float`|0.0|Maximum video level, videos above will be down sampled. Format example is `4.1`|
 |pix-fmt|`csv`||Supported pix-fmt list. Formats not on this list are be converted to the first format on the list|
+|filter|`str`||FFmpeg video filter|
+|force-filter|`bool`|False|Always apply filter and never copy the stream|
+
+## HDR
+|space|`csv`|bt2020nc|Required color-space parameters to qualify as HDR. Not an output setting by a screening parameter|
+|transfer|`csv`|smpte2084|Required color-transfer parameters to qualify as HDR. Not an output setting by a screening parameter|
+|primaries|`csv`|bt2020|Required color-primaries parameters to qualify as HDR. Not an output setting by a screening parameter|
+|filter|`str`||FFmpeg video filter that will apply if source is HDR|
+|force-filter|`bool`|False|Always apply filter and never copy the stream|
 
 ## Audio
 |Key|Type|Default|Description|
@@ -75,7 +84,8 @@ Copy and rename the sample to the config folder or a default config will be crea
 |max-channels|`int`|0|Maximum number of audio channels per stream. Streams with more channels will be down sampled|
 |prefer-more-channels|`bool`|True|When sorting source audio streams, prefer higher channel counts|
 |default-more-channels|`bool`|True|When setting default audio stream, prefer higher channel counts|
-|filter|`str`||FFmpeg audio filter. Setting this will not allow copying audio streams|
+|filter|`str`||FFmpeg audio filter|
+|force-filter|`bool`|False|Always apply filter and never copy the stream|
 |sample-rates|`csv`||Approved audio sample rates, rates not on the approved list will be converted to the first rate on the list|
 |copy-original|`bool`|False|Always include a copy of the original audio stream|
 |ignore-truehd|`csv`|mp4, m4v|Ignore trueHD audio streams for specific extensions (Not supported in MP4 containers). Leave blank to disable|
@@ -88,7 +98,8 @@ Use these settings create an additional high-compatibility stereo audio stream f
 |channel-bitrate|`int`|128|Bitrate of universal audio stream per channel. Multiple by number of channels to get stream bitrate. Use 0 to attempt to guess based on source bitrate|
 |first-stream-only|`bool`|False|Only create a universal audio stream for the first audio stream encountered|
 |move-after|`bool`|False|Move universal audio stream after the source stream|
-|filter|`str`||FFmpeg audio filter. Setting this will not allow copying audio streams
+|filter|`str`||FFmpeg audio filter|
+|force-filter|`bool`|False|Always apply filter and never copy the stream|
 
 ## Subtitle
 |Key|Type|Default|Description|
