@@ -65,6 +65,8 @@ Copy and rename the sample to the config folder or a default config will be crea
 |force-filter|`bool`|False|Always apply filter and never copy the stream|
 
 ## HDR
+|Key|Type|Default|Description|
+|---|---|---|---|
 |space|`csv`|bt2020nc|Required color-space parameters to qualify as HDR. Not an output setting by a screening parameter|
 |transfer|`csv`|smpte2084|Required color-transfer parameters to qualify as HDR. Not an output setting by a screening parameter|
 |primaries|`csv`|bt2020|Required color-primaries parameters to qualify as HDR. Not an output setting by a screening parameter|
