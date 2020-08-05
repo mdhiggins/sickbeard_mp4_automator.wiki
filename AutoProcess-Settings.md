@@ -30,6 +30,7 @@ Copy and rename the sample to the config folder or a default config will be crea
 |process-same-extensions|`bool`|False|Run files with the same input and output extensions through the conversion process. Tagging is not effected. If after options are generated all streams are `copy` conversion will be skipped. Use with caution alongside universal audio and audio copy-original as tracks will keep replicating|
 |force-convert|`bool`|False|Force conversion regardless of streams being in appropriate format|
 |post-process|`bool`|False|Run post process scripts|
+|detailed-progress|`bool`|False|Show full FFmpeg progress line alongside the standard progress bar|
 |preopts|`csv`||Additional comma separated FFmpeg options placed before main commands|
 |postopts|`csv`||Additional command separated FFmpeg options placed after main commands|
 
@@ -93,6 +94,8 @@ Copy and rename the sample to the config folder or a default config will be crea
 |sample-rates|`csv`||Approved audio sample rates, rates not on the approved list will be converted to the first rate on the list|
 |copy-original|`bool`|False|Always include a copy of the original audio stream|
 |ignore-truehd|`csv`|mp4, m4v|Ignore trueHD audio streams for specific extensions (Not supported in MP4 containers). Leave blank to disable|
+|ignored-dispositions|`csv`||Ignore tracks with specific disposition flags, such as commentary|
+|unique-dispositions|`bool`|False|Only use one track from source video per combination of dispositions per language|
 
 ## Universal Audio
 Use these settings create an additional high-compatibility stereo audio stream from more complex audio streams
@@ -124,6 +127,8 @@ Use these settings create an additional high-compatibility stereo audio stream f
 |embed-only-internal-subs|`bool`|False|Limit embedding subtitles to only subs embedded in the source file|
 |filename-dispositions|`csv`|forced|When ripping subtitles, include these dispositions in the filename if present|
 |ignore-embedded-subs|`bool`|False|Ignore sub streams included in source file, external sources will still be processed|
+|ignored-dispositions|`csv`||Ignore tracks with specific disposition flags, such as commentary|
+|unique-dispositions|`bool`|False|Only use one track from source video per combination of dispositions per language|
 |attachment-codec|`csv`||Approved codecs for attachments. Useful for fonts included with source file|
 
 ## Sonarr
