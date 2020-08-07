@@ -208,7 +208,7 @@ Use these settings create an additional high-compatibility stereo audio stream f
 |bypass-label|`str`|bypass|Label that will not be passed back but can still be converted|
 |output-directory|`str`||Custom output directory for Deluge|
 |host|`str`|localhost|Host|
-|port|`int`|58846|Port|
+|port|`int`|58846|Port. Note the daemon port is different from the WebUI port (8112) and can be viewed from the connection manager of the WebUI|
 |apikey|`str`||API key|
 |ssl|`bool`|False|SSL|
 |username|`str`||Deluge username found in `auth` file|
