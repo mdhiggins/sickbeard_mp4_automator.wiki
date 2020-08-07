@@ -56,7 +56,7 @@ Copy and rename the sample to the config folder or a default config will be crea
 |---|---|---|---|
 |codec|`csv`|h264, x264|Approved video codecs. Codecs not on this list are converted to the first codec on the list|
 |max-bitrate|`int`|0|Maximum bitrate for video in Kb. Values above this range will be down sampled. 0 for no limit
-|crf|`int`|-1|CRF value, -1 to disable|
+|crf|`int`|-1|CRF value, -1 to disable. For VAAPI based codecs CRF is not supported and `-qp` will be used instead|
 |crf-profiles|`csv`||Specify custom quality profiles based on input bitrate. Format is `source_bitrate:CRF:maxrate:bufsize`. Multiple profiles may be specified. If the source file's bitrate is greater than the `source_bitrate` that quality profile will be used. Example setting `0:17:4.5M:12M,4100:21:8M:24M,8000:23:10M:30M`. With this setting if a video file with a bitrate of 5000 was used, the profile `4100:21:8M;24M` would be used resulting in a CRF of 21, maxrate of 8M, and bufsize of 24M. These profiles override the simple single `video-crf` and `video-bitrate` setting|
 |codec-parameters|`str`||Additional codec specific parameters. Applies only to h264/h265 using the -x264-params and -x265-params options respectively|
 |max-width|`int`||Maximum video width, videos larger will be down sized|
