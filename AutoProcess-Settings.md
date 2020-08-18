@@ -18,6 +18,7 @@ Copy and rename the sample to the config folder or a default config will be crea
 |hwaccels|`csv`|dxva2, cuvid, qsv, d3d11va|Approved FFmpeg hardware accelerator encoders `hwaccels`. Ignored if they are unavailable in the build of FFmpeg being used|
 |hwaccel-decoders|`csv`|h264_cuvid, mjpeg_cuvid, mpeg1_cuvid, mpeg2_cuvid, mpeg4_cuvid, vc1_cuvid, hevc_qsv, h264_qsv|Approved FFmpeg hardware decoders. Ignored if hwaccel isn't found or unavailable in the build of FFmpeg being used|
 |hwdevices|`dict`|vaapi:/dev/dri/renderD128|Dictionary specifying hardware devices for various codecs, if not specified will fall back to FFmpeg defaults. CSV with key:value pairs. Case sensitive|
+|hwaccel-output-format|`dict`|vaapi:vaapi|Dictionary specifying hwaccel output format for specific hwaccels. CSV with key:value pairs. Can be useful in situations such as 'cuvid' where you want the hwaccel-output-format to be 'cuda'|
 |output-directory|`str`||Optional directory where created files are generated|
 |output-format|`str`|mp4|Wrapped format corresponding to `-f` in FFmpeg|
 |output-extension|`str`|mp4|File extension for created media|
