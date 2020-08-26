@@ -229,7 +229,7 @@ Use these settings create an additional high-compatibility stereo audio stream f
 |bypass-label|`str`|bypass|Label that will not be passed back but can still be converted|
 |output-directory|`str`||Custom output directory for Deluge|
 |host|`str`|localhost|Host|
-|port|`int`|58846|Port|
+|port|`int`|8080|Port|
 |apikey|`str`||API key|
 |ssl|`bool`|False|SSL|
 |username|`str`||Username|
