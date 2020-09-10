@@ -60,6 +60,7 @@ Copy and rename the sample to the config folder or a default config will be crea
 |max-bitrate|`int`|0|Maximum bitrate for video in Kb. Values above this range will be down sampled. 0 for no limit
 |crf|`int`|-1|CRF value, -1 to disable. For VAAPI based codecs CRF is not supported and `-qp` will be used instead|
 |crf-profiles|`csv`||Specify custom quality profiles based on input bitrate. Format is `source_bitrate:CRF:maxrate:bufsize`. Multiple profiles may be specified. If the source file's bitrate is greater than the `source_bitrate` that quality profile will be used. Example setting `0:23:4.5M:12M,4100:21:8M:24M,8000:17:10M:30M`. With this setting if a video file with a bitrate of 5000 was used, the profile `4100:21:8M;24M` would be used resulting in a CRF of 21, maxrate of 8M, and bufsize of 24M. These profiles override the simple single `video-crf` and `video-bitrate` setting|
+|preset|`str`||FFMpeg video encoding present option|
 |codec-parameters|`str`||Additional codec specific parameters. Applies only to h264/h265 using the -x264-params and -x265-params options respectively|
 |dynamic-paramters|`bool`|False|Attempt to fill in codec params by reading framedata|
 |max-width|`int`||Maximum video width, videos larger will be down sized|
@@ -76,6 +77,7 @@ Copy and rename the sample to the config folder or a default config will be crea
 |space|`csv`|bt2020nc|Required color-space parameters to qualify as HDR. Not an output setting but a screening parameter|
 |transfer|`csv`|smpte2084|Required color-transfer parameters to qualify as HDR. Not an output setting but a screening parameter|
 |primaries|`csv`|bt2020|Required color-primaries parameters to qualify as HDR. Not an output setting but a screening parameter|
+|preset|`str`||FFMpeg video encoding present option|
 |codec-parameters|`str`||Additional codec specific parameters. Applies only to h264/h265 using the -x264-params and -x265-params options respectively but only applied for HDR sources|
 |filter|`str`||FFmpeg video filter that will apply if source is HDR|
 |force-filter|`bool`|False|Always apply filter and never copy the stream|
