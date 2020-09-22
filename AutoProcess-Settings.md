@@ -32,6 +32,7 @@ Copy and rename the sample to the config folder or a default config will be crea
 |process-same-extensions|`bool`|False|Run files with the same input and output extensions through the conversion process. Tagging is not effected. If after options are generated all streams are `copy` conversion will be skipped. Use with caution alongside universal audio and audio copy-original as streams will keep replicating|
 |force-convert|`bool`|False|Force conversion regardless of streams being in appropriate format|
 |post-process|`bool`|False|Run post process scripts|
+|wait-post-process|`bool`|False|Wait for post processing scripts to complete before moving on, can be helpful to prevent asynchronous errors|
 |detailed-progress|`bool`|False|Show full FFmpeg progress line alongside the standard progress bar|
 |preopts|`csv`||Additional comma separated FFmpeg options placed before main commands|
 |postopts|`csv`||Additional command separated FFmpeg options placed after main commands|
@@ -145,6 +146,7 @@ Use these settings create an additional high-compatibility stereo audio stream f
 |apikey|`str`||API key|
 |ssl|`bool`|False|SSL|
 |webroot|`str`||webroot|
+|force-rename|`bool`|`False`|Preemptively renames files before processing in order to force Sonarr to do a rename scan. Useful if you want to include codecs in the file name which are likely to change during the conversion process|
 
 ## Radarr
 |Key|Type|Default|Description|
@@ -154,6 +156,7 @@ Use these settings create an additional high-compatibility stereo audio stream f
 |apikey|`str`||API key|
 |ssl|`bool`|False|SSL|
 |webroot|`str`||Webroot|
+|force-rename|`bool`|`False`|Preemptively renames files before processing in order to force Radarr to do a rename scan. Useful if you want to include codecs in the file name which are likely to change during the conversion process|
 
 ## Sickbeard
 |Key|Type|Default|Description|
