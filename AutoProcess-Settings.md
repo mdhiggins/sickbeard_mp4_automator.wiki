@@ -204,6 +204,7 @@ Use these settings create an additional high-compatibility stereo audio stream f
 |radarr-category|`str`|radarr|Category that will be passed back to Radarr|
 |bypass-category|`str`|bypass|Category that will not be passed back but can still be converted|
 |output-directory|`str`||Custom output directory for SAB|
+|path-mapping|`dict`||Custom path mapping option for virtual environments. Translates local paths prior to passing the directory to the API. Use = to link together with left side as the local path and right side as the remote path. Example `C:\Downloads=D:\Media\Import`
 
 ## Deluge
 |Key|Type|Default|Description|
@@ -223,6 +224,7 @@ Use these settings create an additional high-compatibility stereo audio stream f
 |username|`str`||Deluge username found in `auth` file|
 |password|`str`||Deluge password found in `auth` file|
 |remove|`bool`|False|Remove torrent after processing|
+|path-mapping|`dict`||Custom path mapping option for virtual environments. Translates local paths prior to passing the directory to the API. Use = to link together with left side as the local path and right side as the remote path. Example `C:\Downloads=D:\Media\Import`
 
 ## qBittorrent
 |Key|Type|Default|Description|
@@ -243,6 +245,7 @@ Use these settings create an additional high-compatibility stereo audio stream f
 |password|`str`||Password|
 |action-before|`str`||Valid options pause|
 |action-after|`str`||Valid options resume/delete/deletedata|
+|path-mapping|`dict`||Custom path mapping option for virtual environments. Translates local paths prior to passing the directory to the API. Use = to link together with left side as the local path and right side as the remote path. Example `C:\Downloads=D:\Media\Import`
 
 ## uTorrent
 |Key|Type|Default|Description|
@@ -264,6 +267,7 @@ Use these settings create an additional high-compatibility stereo audio stream f
 |webui|`bool`|False|Enabled WebUI allowing script to change the state of torrents|
 |action-before|`str`||Valid options `stop`/`pause`|
 |action-after|`str`||Valid options `start`/`stop`/`pause`/`unpause`/`remove`/`removedata`|
+|path-mapping|`dict`||Custom path mapping option for virtual environments. Translates local paths prior to passing the directory to the API. Use = to link together with left side as the local path and right side as the remote path. Example `C:\Downloads=D:\Media\Import`
 
 ## Plex
 |Key|Type|Default|Description|
