@@ -21,6 +21,7 @@ Python 3 preferred, though Python 2 should be compatible. Future updates are not
 - `stevedore` (this will be automatically installed with subliminal)
 - `python-dateutil` (this will be automatically installed with subliminal)
 - `qtfaststart`
+- `pymediainfo`
 
 Deluge
 - `deluge-client`
