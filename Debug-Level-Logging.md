@@ -8,4 +8,9 @@ If I've asked you to provide full conversion details of a log for an issue, perf
 4. Run the conversion (only 1, do not run multiple)
 5. Post the full log info from `/SMA/config/sma.log` from start to finish with accompanying `autoProcess.ini` configuration used, feel free to censor API keys before posting
 
-If a file is produced but is not in the format you are expecting, please post an FFProbe output as well using `ffprobe -show_format -show_streams <file>`. You can include data from MediaInfo as well but this is less helpful since the script uses FFProbe to read most data.
+If a file is produced but is not in the format you are expecting, please post an FFProbe output as well using
+
+```
+ffprobe -show_format -show_streams <file>```
+
+You can include data from MediaInfo as well but this is less helpful since the script uses FFProbe to read most data.
