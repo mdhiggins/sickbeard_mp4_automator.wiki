@@ -1,0 +1,9 @@
+To enable debug level logging, modify `logging.ini` inside your `/config` folder
+
+If I've asked you to provide full conversion details of a log for an issue, perform the following steps
+
+1. Navigate to your `/SMA/config` folder
+2. Backup or delete and remove any existing sma.log files
+3. Modify `logging.ini` so that under the `[logger_fileHandler]` section `level = DEBUG`
+4. Run the conversion (only 1, do not run multiple)
+5. Post the full log info from sma.log from start to finish with accompanying `autoProcess.ini` configuration used, feel free to censor API keys
