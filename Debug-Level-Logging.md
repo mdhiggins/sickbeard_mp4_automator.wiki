@@ -1,4 +1,4 @@
-To enable debug level logging, modify `logging.ini` inside your `/config` folder
+To enable debug level logging, modify `logging.ini` inside your `/SMA/config` folder
 
 If I've asked you to provide full conversion details of a log for an issue, perform the following steps
 
