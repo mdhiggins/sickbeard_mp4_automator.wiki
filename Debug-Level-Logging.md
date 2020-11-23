@@ -11,6 +11,7 @@ If I've asked you to provide full conversion details of a log for an issue, perf
 If a file is produced but is not in the format you are expecting, please post an FFProbe output as well using
 
 ```
-ffprobe -show_format -show_streams <file>```
+ffprobe -show_format -show_streams <file>
+```
 
 You can include data from MediaInfo as well but this is less helpful since the script uses FFProbe to read most data.
