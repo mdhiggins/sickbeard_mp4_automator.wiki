@@ -30,6 +30,7 @@ Copy and rename the sample to the config folder or a default config will be crea
 |delete-original|`bool`|True|Delete original files|
 |sort-streams|`bool`|False|Sort streams but language preferences and channels|
 |process-same-extensions|`bool`|False|Run files with the same input and output extensions through the conversion process. Tagging is not effected. If after options are generated all streams are `copy` conversion will be skipped. Use with caution alongside universal audio and audio copy-original as streams will keep replicating|
+|bypass-if-copying-all|`bool`|False|Bypass conversion if input and output extensions are the same, the number of input and output streams is equal, and all codecs are set to copy. Stream level metadata (titles, stream sorting, etc) will not be applied if this condition is met|
 |force-convert|`bool`|False|Force conversion regardless of streams being in appropriate format|
 |post-process|`bool`|False|Run post process scripts|
 |wait-post-process|`bool`|False|Wait for post processing scripts to complete before moving on, can be helpful to prevent asynchronous errors|
