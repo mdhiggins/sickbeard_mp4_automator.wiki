@@ -75,6 +75,7 @@ Copy and rename the sample to the config folder or a default config will be crea
 ## HDR
 |Key|Type|Default|Description|
 |---|---|---|---|
+|codec|`csv`||Approved video codecs if the source is HDR. Codecs not on this list are converted to the first codec on the list. Leave blank to use the same codec pool as non HDR sources|
 |pix-fmt|`csv`||Supported pix-fmt list. Formats not on this list are be converted to the first format on the list|
 |space|`csv`|bt2020nc|Required color-space parameters to qualify as HDR. Not an output setting but a screening parameter|
 |transfer|`csv`|smpte2084|Required color-transfer parameters to qualify as HDR. Not an output setting but a screening parameter|
