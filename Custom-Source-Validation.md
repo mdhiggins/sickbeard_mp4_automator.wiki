@@ -7,5 +7,6 @@ Params
 
 * **MediaProcessor** object `mp`
 * **MediaInfo** object `info`
+* **String** path to file `inputfile`
 
 Return value should be a `bool`
