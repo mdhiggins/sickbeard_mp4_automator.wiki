@@ -5,7 +5,7 @@ Method is `validation`
 Sample is located in `./setup/custom.py.sample`
 Params
 
-* **MediaProcessor **object `mp`
-* **MediaInfo **object `info`
+* **MediaProcessor** object `mp`
+* **MediaInfo** object `info`
 
 Return value should be a `bool`
