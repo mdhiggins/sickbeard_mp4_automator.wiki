@@ -2,13 +2,13 @@
 
 File location is `./config/custom.py`
 
+Sample is located in `./setup/custom.py.sample`
+
 ## Methods
 
 * `validation`
 * `blockVideoCopy`
 * `blockAudioCopy`
-
-Sample is located in `./setup/custom.py.sample`
 
 ### Params for `validation`
 
