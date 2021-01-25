@@ -59,7 +59,8 @@ Copy and rename the sample to the config folder or a default config will be crea
 |Key|Type|Default|Description|
 |---|---|---|---|
 |codec|`csv`|h264, x264|Approved video codecs. Codecs not on this list are converted to the first codec on the list|
-|max-bitrate|`int`|0|Maximum bitrate for video in Kb. Values above this range will be down sampled. 0 for no limit
+|max-bitrate|`int`|0|Maximum bitrate for video in Kb. Values above this range will be down sampled. 0 for no limit|
+|bitrate-ratio|`dict`||Dictionary of float values that sets the relative bitrate ratio based on the **input/source** codec. Blank defaults to `1.0`. Example for converting all incoming h264 videos to 60% bitrate and hevc to 80% would be `h264:0.6, hevc:0.8`. Useful if coming from a less efficient codec with aim of reducing bitrate|
 |crf|`int`|-1|CRF value, -1 to disable. For VAAPI based codecs CRF is not supported and `-qp` will be used instead|
 |crf-profiles|`csv`||Specify custom quality profiles based on input bitrate. Format is `source_bitrate:CRF:maxrate:bufsize`. Multiple profiles may be specified. If the source file's bitrate is greater than the `source_bitrate` that quality profile will be used. Example setting `0:23:4.5M:12M,4100:21:8M:24M,8000:17:10M:30M`. With this setting if a video file with a bitrate of 5000 was used, the profile `4100:21:8M;24M` would be used resulting in a CRF of 21, maxrate of 8M, and bufsize of 24M. These profiles override the simple single `video-crf` and `video-bitrate` setting|
 |preset|`str`||FFMpeg video encoding present option|
