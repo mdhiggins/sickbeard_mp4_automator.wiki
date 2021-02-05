@@ -36,8 +36,8 @@ Copy and rename the sample to the config folder or a default config will be crea
 |wait-post-process|`bool`|False|Wait for post processing scripts to complete before moving on, can be helpful to prevent asynchronous errors|
 |detailed-progress|`bool`|False|Show full FFmpeg progress line alongside the standard progress bar|
 |opts-separator|`str`|,|Value used as the separator for preopts and postopts|
-|preopts|`csv`||Additional character separated FFmpeg options placed before main commands, separator character defined by opts-separator|
-|postopts|`csv`||Additional character separated FFmpeg options placed after main commands, separator character defined by opts-separator|
+|preopts|`csv`*||Additional character separated FFmpeg options placed before main commands, separator character defined by opts-separator|
+|postopts|`csv`*||Additional character separated FFmpeg options placed after main commands, separator character defined by opts-separator|
 
 ## Permissions
 |Key|Type|Default|Description|
