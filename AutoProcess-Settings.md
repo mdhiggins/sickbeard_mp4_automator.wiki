@@ -68,7 +68,7 @@ Copy and rename the sample to the config folder or a default config will be crea
 |codec-parameters|`str`||Additional codec specific parameters. Applies only to h264/h265 using the -x264-params and -x265-params options respectively|
 |dynamic-paramters|`bool`|False|Attempt to fill in codec params by reading framedata|
 |max-width|`int`||Maximum video width, videos larger will be down sized|
-|profile|`str`||Video profile|
+|profile|`csv`||Video profiles. Profiles not on this list are be converted to the first profile on the list|
 |max-level|`float`|0.0|Maximum video level, videos above will be down sampled. Format example is `4.1`|
 |pix-fmt|`csv`||Supported pix-fmt list. Formats not on this list are be converted to the first format on the list|
 |filter|`str`||FFmpeg video filter|
@@ -86,6 +86,7 @@ Copy and rename the sample to the config folder or a default config will be crea
 |codec-parameters|`str`||Additional codec specific parameters. Applies only to h264/h265 using the -x264-params and -x265-params options respectively but only applied for HDR sources|
 |filter|`str`||FFmpeg video filter that will apply if source is HDR|
 |force-filter|`bool`|False|Always apply filter and never copy the stream|
+|profile|`csv`||Video profiles. Profiles not on this list are be converted to the first profile on the list|
 
 ## Audio
 |Key|Type|Default|Description|
