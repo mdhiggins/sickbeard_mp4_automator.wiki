@@ -110,7 +110,7 @@ Copy and rename the sample to the config folder or a default config will be crea
 |unique-dispositions|`bool`|False|Only use one stream from source video per combination of dispositions per language|
 
 ## Audio.ChannelFilters
-Use these settings specify specific filters for transitioning from one set of audio channels to another set. A 6-2 sample is provided
+Use these settings to specify specific filters for transitioning from one set of audio channels to another set. A 6-2 sample which will be applied only if transitioning from a 6 channel source to a 2/stereo channel output is provided but any number of combinations can be defined here
 |Key|Type|Default|Description|
 |---|---|---|---|
 |`Input`-`Output`|`str`||Filter string for the specified input and output channel combination|
