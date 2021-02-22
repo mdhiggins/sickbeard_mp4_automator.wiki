@@ -11,7 +11,7 @@ Python 3 preferred, though Python 2 should be compatible. Future updates are not
 
 - `setuptools`
 - `requests`
-- `requests[security]`
+- `idna`
 - `requests-cache`
 - `babelfish`
 - `tmdbsimple`
