@@ -38,6 +38,7 @@ Copy and rename the sample to the config folder or a default config will be crea
 |opts-separator|`str`|,|Value used as the separator for preopts and postopts|
 |preopts|`csv`*||Additional character separated FFmpeg options placed before main commands, separator character defined by opts-separator|
 |postopts|`csv`*||Additional character separated FFmpeg options placed after main commands, separator character defined by opts-separator|
+|regex-directory-replace|`regex`|[^\w\-_\. ]|Regular expression (regex) for re.sub to replace invalid characters from torrent names when directories are created|
 
 ## Permissions
 |Key|Type|Default|Description|
