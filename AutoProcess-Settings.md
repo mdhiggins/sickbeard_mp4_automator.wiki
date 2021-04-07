@@ -171,6 +171,7 @@ Optional section to specify account information for subliminal subtitle provider
 |webroot|`str`||webroot|
 |force-rename|`bool`|`False`|Preemptively renames files before processing in order to force Sonarr to do a rename scan. Useful if you want to include codecs in the file name which are likely to change during the conversion process|
 |rescan|`bool`|True|After conversion is complete, trigger a rescan and rename so that Sonarr's database is up to date on the latest extension and format of the file. This will also attempt to backup subtitle files as these can be deleted during a rescan inadvertently. If your conversion is handled before the file is passed back to Sonarr you can set this to False|
+|blockreprocess|`bool`|False|Block processing same extensions from Sonarr. Useful if you know all incoming files have already been processed but you still want to tag to avoid duplicate stream creation|
 
 ## Radarr
 |Key|Type|Default|Description|
@@ -182,6 +183,7 @@ Optional section to specify account information for subliminal subtitle provider
 |webroot|`str`||Webroot|
 |force-rename|`bool`|`False`|Preemptively renames files before processing in order to force Radarr to do a rename scan. Useful if you want to include codecs in the file name which are likely to change during the conversion process|
 |rescan|`bool`|True|After conversion is complete, trigger a rescan and rename so that Radarr's database is up to date on the latest extension and format of the file. This will also attempt to backup subtitle files as these can be deleted during a rescan inadvertently. If your conversion is handled before the file is passed back to Radarr you can set this to False|
+|blockreprocess|`bool`|False|Block processing same extensions from Radarr. Useful if you know all incoming files have already been processed but you still want to tag to avoid duplicate stream creation|
 
 ## Sickbeard
 |Key|Type|Default|Description|
