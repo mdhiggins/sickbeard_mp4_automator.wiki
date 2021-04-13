@@ -13,6 +13,9 @@ torrentcategory=$1
 pathextraction=/dwnldr/tor/extracted
 pathconversion=/dwnldr/tor/converted
 
+pythonpath=/usr/local/sma/ven/bin/python3
+smapath=/usr/local/sma
+
 if [ "$torrentcategory" = "bypass" ]; then
 	#echo "skipping this since it's in the bypass category"
 	exit 0
@@ -27,17 +30,17 @@ if [[ -d "$torrentrootpath" ]]; then
 	wait $!
 	if [ $extracted -eq 0 ]; then
 		if [[ -n $(find "$pathextraction/$torrentname" -type f -size +50M) ]]; then
-			/usr/local/bin/python3.8 /opt/mp4automator/qBittorrentPostProcess.py "$torrentcategory" "$torrenttracker" "$pathextraction/$torrentname" "$pathextraction/$torrentname" "$torrentname" "$torrentid"
+			"$pythonpath" "$smapath/qBittorrentPostProcess.py" "$torrentcategory" "$torrenttracker" "$pathextraction/$torrentname" "$pathextraction/$torrentname" "$torrentname" "$torrentid"
 		else
-			/usr/local/bin/python3.8 /opt/mp4automator/qBittorrentPostProcess.py "$torrentcategory" "$torrenttracker" "$torrentrootpath" "$torrentpath" "$torrentname" "$torrentid"
+			"$pythonpath" "$smapath/qBittorrentPostProcess.py" "$torrentcategory" "$torrenttracker" "$torrentrootpath" "$torrentpath" "$torrentname" "$torrentid"
 		fi
 	else
-		/usr/local/bin/python3.8 /opt/mp4automator/qBittorrentPostProcess.py "$torrentcategory" "$torrenttracker" "$torrentrootpath" "$torrentpath" "$torrentname" "$torrentid"
+		"$pythonpath" "$smapath/qBittorrentPostProcess.py" "$torrentcategory" "$torrenttracker" "$torrentrootpath" "$torrentpath" "$torrentname" "$torrentid"
 	fi
 	rm -rf "$pathextraction/$torrentname"
 elif [[ -f "$torrentpath" ]]; then
 	#echo "$torrentpath" + " is a file"
-	/usr/local/bin/python3.8 /opt/mp4automator/qBittorrentPostProcess.py "$torrentcategory" "$torrenttracker" "$torrentrootpath" "$torrentpath" "$torrentname" "$torrentid"
+	"$pythonpath" "$smapath/qBittorrentPostProcess.py" "$torrentcategory" "$torrenttracker" "$torrentrootpath" "$torrentpath" "$torrentname" "$torrentid"
 fi
 
 exit 0
