@@ -1,5 +1,7 @@
 ## Custom shell script that will extract files before executing
 
+You will need to provide a binary for [unrarall](https://github.com/arfoll/unrarall) and update the relevant environment variables including `pythonpath`, `smapath`, `pathextraction`, `pathconversion`, and `unrarpath`.
+
 ```
 #!/bin/sh
 
@@ -15,6 +17,7 @@ pathconversion=/dwnldr/tor/converted
 
 pythonpath=/usr/local/sma/venv/bin/python3
 smapath=/usr/local/sma
+unrarpath=/opt/qbittorrent/unrarall/unrarall
 
 if [ "$torrentcategory" = "bypass" ]; then
 	#echo "skipping this since it's in the bypass category"
@@ -25,7 +28,7 @@ if [[ -d "$torrentrootpath" ]]; then
 	#echo "$torrentrootpath" + " is a directory"
 	mkdir "$pathextraction/$torrentname"
 	mkdir "$pathconversion/$torrentname"
-	/opt/qbittorrent/unrarall/unrarall -v -o "$pathextraction/$torrentname" "$torrentrootpath"
+	"$unrarpath" -v -o "$pathextraction/$torrentname" "$torrentrootpath"
 	extracted=$?
 	wait $!
 	if [ $extracted -eq 0 ]; then
