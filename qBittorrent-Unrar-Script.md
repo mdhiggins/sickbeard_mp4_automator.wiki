@@ -13,7 +13,7 @@ torrentcategory=$1
 pathextraction=/dwnldr/tor/extracted
 pathconversion=/dwnldr/tor/converted
 
-pythonpath=/usr/local/sma/ven/bin/python3
+pythonpath=/usr/local/sma/venv/bin/python3
 smapath=/usr/local/sma
 
 if [ "$torrentcategory" = "bypass" ]; then
