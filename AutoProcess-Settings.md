@@ -57,6 +57,7 @@ Copy and rename the sample to the config folder or a default config will be crea
 |download-artwork|`str`|poster|Download artwork and embed in media. `poster`, `thumb`, `True`, `False` are valid options|
 |sanitize-disposition|`csv`||List of dispositions that will be ignored from the source file. Leave blank to preserve all disposition data|
 |strip-metadata|`bool`|False|Strips any extra metadata that may be carried over from the source file by appending `-map_metadata -1` to your FFMPEG command after the input file|
+|keep-titles|`bool`|False|Preserves any existing title metadata from source material instead of writing clean titles based on disposition|
 
 ## Video
 |Key|Type|Default|Description|
