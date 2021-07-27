@@ -107,9 +107,11 @@ Copy and rename the sample to the config folder or a default config will be crea
 |filter|`str`||FFmpeg audio filter|
 |force-filter|`bool`|False|Always apply filter and never copy the stream|
 |sample-rates|`csv`||Approved audio sample rates, rates not on the approved list will be converted to the first rate on the list|
+|sample-format|`str`||Set a sample format. This is a basic value and will not force conversion when remuxing would otherwise be appropriate but can be applied to any stream conversion that would otherwise take place. Accepts values displayed on `ffmpeg -sample_fmts` not bit depth values|
 |copy-original|`bool`|False|Always include a copy of the original audio stream|
+|copy-original-before|`bool`|False|When copying an original stream, include this stream before the converted stream instead of after, will impact default audio track selection|
 |ignore-truehd|`csv`|mp4, m4v|Ignore trueHD audio streams for specific extensions (Not supported in MP4 containers). Leave blank to disable|
-|ignored-dispositions|`csv`||Ignore streams with specific disposition flags, such as commentary|
+|ignored-dispositions|`csv`||Ignore streams with specific disposition flags, such as commentary. Only valid FFMpeg dispositions values can be included here. See [disposition](https://ffmpeg.org/ffmpeg.html) section of documentation for potential values|
 |unique-dispositions|`bool`|False|Only use one stream from source video per combination of dispositions per language|
 
 ## Audio.ChannelFilters
