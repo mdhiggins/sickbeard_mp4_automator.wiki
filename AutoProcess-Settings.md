@@ -210,26 +210,12 @@ Optional section to specify account information for subliminal subtitle provider
 |username|`str`||Username|
 |password|`str`||Password|
 
-## CouchPotato
-|Key|Type|Default|Description|
-|---|---|---|---|
-|host|`str`|localhost|Host|
-|port|`int`|5050|Port|
-|apikey|`str`||API key|
-|ssl|`bool`|False|SSL|
-|webroot|`str`||Webroot|
-|username|`str`||Username|
-|password|`str`||Password|
-|delay|`int`|65|Delay|
-|method|`str`|renamer|CP Method|
-
 ## SABNZBD
 |Key|Type|Default|Description|
 |---|---|---|---|
 |convert|`bool`|True|Convert video files as part of post SAB processing|
 |sickbeard-category|`str`|sickbeard|Category that will be passed back to Sickbeard|
 |sickrage-category|`str`|sickrage|Category that will be passed back to Sickrage|
-|couchpotato-category|`str`|sickbeard|Category that will be passed back to Couch Potato|
 |sonarr-category|`str`|sonarr|Category that will be passed back to Sonarr|
 |radarr-category|`str`|radarr|Category that will be passed back to Radarr|
 |bypass-category|`str`|bypass|Category that will not be passed back but can still be converted|
@@ -242,7 +228,6 @@ Optional section to specify account information for subliminal subtitle provider
 |convert|`bool`|True|Convert video files as part of post Deluge processing|
 |sickbeard-label|`str`|sickbeard|Label that will be passed back to Sickbeard|
 |sickrage-label|`str`|sickrage|Label that will be passed back to Sickrage|
-|couchpotato-label|`str`|sickbeard|Label that will be passed back to Couch Potato|
 |sonarr-label|`str`|sonarr|Label that will be passed back to Sonarr|
 |radarr-label|`str`|radarr|Label that will be passed back to Radarr|
 |bypass-label|`str`|bypass|Label that will not be passed back but can still be converted|
@@ -262,7 +247,6 @@ Optional section to specify account information for subliminal subtitle provider
 |convert|`bool`|True|Convert video files as part of post Deluge processing|
 |sickbeard-label|`str`|sickbeard|Label that will be passed back to Sickbeard|
 |sickrage-label|`str`|sickrage|Label that will be passed back to Sickrage|
-|couchpotato-label|`str`|sickbeard|Label that will be passed back to Couch Potato|
 |sonarr-label|`str`|sonarr|Label that will be passed back to Sonarr|
 |radarr-label|`str`|radarr|Label that will be passed back to Radarr|
 |bypass-label|`str`|bypass|Label that will not be passed back but can still be converted|
@@ -283,7 +267,6 @@ Optional section to specify account information for subliminal subtitle provider
 |convert|`bool`|True|Convert video files as part of post Deluge processing|
 |sickbeard-label|`str`|sickbeard|Label that will be passed back to Sickbeard|
 |sickrage-label|`str`|sickrage|Label that will be passed back to Sickrage|
-|couchpotato-label|`str`|sickbeard|Label that will be passed back to Couch Potato|
 |sonarr-label|`str`|sonarr|Label that will be passed back to Sonarr|
 |radarr-label|`str`|radarr|Label that will be passed back to Radarr|
 |bypass-label|`str`|bypass|Label that will not be passed back but can still be converted|
