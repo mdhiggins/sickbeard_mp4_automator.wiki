@@ -50,7 +50,7 @@ Copy and rename the sample to the config folder or a default config will be crea
 ## Metadata
 |Key|Type|Default|Description|
 |---|---|---|---|
-|relocate-moov|`bool`|True|Relocate MOOV atom using QTFastStart. MP4 only|
+|relocate-moov|`bool`|True|Relocate MOOV atom using QTFastStart for MP4 files to optimize for streaming. For MKV files the FFMPEG parameter `reserve_index_space` will be applied to achieve similar streaming optimization|
 |full-path-guess|`bool`|True|Use full path when guessing file information in manual.py|
 |tag|`bool`|True|Tag files with metadata from TMDB. MP4 only|
 |tag-language|`lang`||Tag language in 2-3 char language code, defaults to English if not specified|
