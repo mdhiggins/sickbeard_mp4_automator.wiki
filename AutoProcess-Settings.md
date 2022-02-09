@@ -163,7 +163,7 @@ Use these settings create an additional high-compatibility stereo audio stream f
 |download-hearing-impaired-subs|`bool`|False|Download hearing impaired subtitles using subliminal|
 |download-providers|`csv`|Subliminal providers, leave blank to use default providers|
 
-## Subtitle.Subliminal
+## Subtitle.Subliminal.Auth
 Optional section to specify account information for subliminal subtitle providers. Keys are dynamic and should be the subtitle provider name as defined by subliminal and your `download-providers` options
 |Key|Type|Default|Description|
 |---|---|---|---|
