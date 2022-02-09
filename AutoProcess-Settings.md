@@ -169,6 +169,8 @@ Optional section to specify account information for subliminal subtitle provider
 |---|---|---|---|
 |`provider`|`str`|`username:password`|Account information for subliminal download providers. Optional. Key is the provider name. Value is the username and password separated by a `:`|
 
+**See https://subliminal.readthedocs.io/en/latest/user/how_it_works.html#providers for providers**
+
 ## Sonarr
 |Key|Type|Default|Description|
 |---|---|---|---|
