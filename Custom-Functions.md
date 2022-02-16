@@ -18,6 +18,10 @@ Sample is located in `./setup/custom.py.sample`
 
 Return value should be a `bool`. True is file should be considered valid, false to reject. File still may be rejected if it fails other checks in the analysis
 
+#### Tip
+
+The validation method can also be used to intercept the script settings object and make changes to your settings based on conditionals. The `mp.settings` object is an instead of `ReadSettings` and will be passed on when the generateOptions method is called so changes you make here will carry through. This is a good option if you have complex conditions where you'll want to use alternate settings. You could in theory here create a whole new ReadSettings instance with an alternate autoProcess.ini file if desired
+
 ### Params for `blockVideoCopy` and `blockAudioCopy`
 
 * **MediaProcessor** object `mp`
