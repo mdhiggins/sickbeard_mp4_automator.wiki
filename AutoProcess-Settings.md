@@ -74,6 +74,7 @@ Copy and rename the sample to the config folder or a default config will be crea
 |profile|`csv`||Video profiles. Profiles not on this list are be converted to the first profile on the list|
 |max-level|`float`|0.0|Maximum video level, videos above will be down sampled. Format example is `4.1`|
 |pix-fmt|`csv`||Supported pix-fmt list. Formats not on this list are be converted to the first format on the list|
+|prioritize-source-pix-fmt|`bool`|True|When decided pix_fmt, the script will attempt to keep the same format as long as it's included on the allowed list if video conversion must take place, set to `False` to use the first pix_fmt on the list instead if conversion must take place (will not impact conversion needed decisions)|
 |filter|`str`||FFmpeg video filter|
 |force-filter|`bool`|False|Always apply filter and never copy the stream|
 
