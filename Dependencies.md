@@ -22,6 +22,7 @@ Python 3 preferred, though Python 2 should be compatible. Future updates are not
 - `python-dateutil` (this will be automatically installed with subliminal)
 - `qtfaststart`
 - `pymediainfo`
+- `cleanit`
 
 Deluge
 - `deluge-client`
