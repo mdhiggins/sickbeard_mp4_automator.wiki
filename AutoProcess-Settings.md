@@ -157,6 +157,15 @@ Use these settings create an additional high-compatibility stereo audio stream f
 |unique-dispositions|`bool`|False|Only use one stream from source video per combination of dispositions per language|
 |attachment-codec|`csv`||Approved codecs for attachments. Useful for fonts included with source file|
 
+## Subtitle.CleanIt
+|Key|Type|Default|Description|
+|---|---|---|---|
+|enabled|`bool`|False|Enable the CleanIt feature for subtitles. Only works on text based subtitle tracks|
+|config-path|`str`||Path to optional yaml config file for CleanIt, can leave blank and just use tags for simple setup|
+|tags|`csv`||CleanIt tags. `default, no-style` is a good starting set up options. See link below for list of possible tags|
+
+See documentation [here](https://github.com/ratoaq2/cleanit) for available tags and configuration file format.
+
 ## Subtitle.Subliminal
 |Key|Type|Default|Description|
 |---|---|---|---|
