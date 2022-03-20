@@ -9,6 +9,8 @@ Sample is located in `./setup/custom.py.sample`
 * `validation`
 * `blockVideoCopy`
 * `blockAudioCopy`
+* `skipStream`
+* `skipUA`
 
 ### Params for `validation`
 
@@ -29,3 +31,12 @@ The validation method can also be used to intercept the script settings object a
 * **String** path to file `inputfile`
 
 Return value should be a `bool`. True if you want to block the stream from being copied, false to continue with normal script operation. Stream may not be copied if it fails other checks in the analysis.
+
+### Params for `skipStream` and `skipUA`
+
+* * **MediaProcessor** object `mp`
+* **MediaStreamInfo** object `stream`
+* **MediaInfo** object `info`
+* **String** path to file `inputfile`
+
+Return value should be a `bool`. True if you want to skip the source stream either entirely for `skipStream` or just for the purposes of creating a universal audio track for `skipUA`.
