@@ -28,7 +28,6 @@ Copy and rename the sample to the config folder or a default config will be crea
 |copy-to|`csv`*||Directories in which to make copies of final files, separated by `\|`|
 |move-to|`str`||Directory in which to move final processed files|
 |delete-original|`bool`|True|Delete original files|
-|sort-streams|`bool`|False|Sort streams but language preferences and channels|
 |process-same-extensions|`bool`|False|Run files with the same input and output extensions through the conversion process. Tagging is not effected. If after options are generated all streams are `copy` conversion will be skipped. Use with caution alongside universal audio and audio copy-original as streams will keep replicating|
 |bypass-if-copying-all|`bool`|False|Bypass conversion if input and output extensions are the same, the number of input and output streams is equal, and all codecs are set to copy. Stream level metadata (titles, stream sorting, etc) will not be applied if this condition is met|
 |force-convert|`bool`|False|Force conversion regardless of streams being in appropriate format|
@@ -39,6 +38,7 @@ Copy and rename the sample to the config folder or a default config will be crea
 |preopts|`csv`*||Additional character separated FFmpeg options placed before main commands, separator character defined by opts-separator|
 |postopts|`csv`*||Additional character separated FFmpeg options placed after main commands, separator character defined by opts-separator|
 |regex-directory-replace|`regex`|[^\w\-_\. ]|Regular expression (regex) for re.sub to replace invalid characters from torrent names when directories are created|
+|sort-streams|`bool`|False|_Deprecated, see sorting_|
 
 ## Permissions
 |Key|Type|Default|Description|
@@ -104,8 +104,6 @@ Copy and rename the sample to the config folder or a default config will be crea
 |variable-bitrate|`int`|0|Set a variable bitrate / quality profile if supported by your audio codec, range and value is codec dependent|
 |max-bitrate|`int`|0|Maximum audio stream bitrate regardless of channels. 0 for no limit|
 |max-channels|`int`|0|Maximum number of audio channels per stream. Streams with more channels will be down sampled|
-|prefer-more-channels|`bool`|True|When sorting source audio streams, prefer higher channel counts|
-|default-more-channels|`bool`|True|When setting default audio stream, prefer higher channel counts|
 |profile|`str`||FFmpeg audio profile|
 |filter|`str`||FFmpeg audio filter|
 |force-filter|`bool`|False|Always apply filter and never copy the stream|
@@ -117,6 +115,17 @@ Copy and rename the sample to the config folder or a default config will be crea
 |ignored-dispositions|`csv`||Ignore streams with specific disposition flags, such as commentary. Only valid FFMpeg dispositions values can be included here. See [disposition](https://ffmpeg.org/ffmpeg.html) section of documentation for potential values|
 |unique-dispositions|`bool`|False|Only use one stream from source video per combination of dispositions per language|
 |stream-codec-combinations|`csv`||CSV list of codec combinations that when found in the order specified will be analyzed to determine if they may represent different quality version of the same stream. Example would be `trudhd:ac3:aac, truehd:ac3, ac3:aac`. This will do is analyze the source audio for any combination of those 2 codecs in order, if any combinations are found, it then checks to see if those tracks have the same disposition and language (this should prevent things like commentary tracks from getting flagged inadvertently)|
+|prefer-more-channels|`bool`|True|_Deprecated, see sorting_|
+|default-more-channels|`bool`|True|_Deprecated, see sorting_|
+
+## Audio.Sorting
+See [sorting](https://github.com/mdhiggins/sickbeard_mp4_automator/wiki/Sorting) for valid sorting keys and modifiers
+|Key|Type|Default|Description|
+|---|---|---|---|
+|sorting|`csv`|language, channels.d, d.comment|List of language stream sorting keys|
+|default-sorting|`csv`|channels.d, d.comment|List of default stream selection sorting keys (if you don't want default stream to be the first stream)|
+|codecs|`csv`||Custom list of codecs to be used for sorting with the `codecs` key|
+|final-sort|`bool`|False|Perform an additional sort pass after addition of all extra tracks created by universal audio and copy original options, useful if you do not care about clustering streams from the same input source together|
 
 ## Audio.ChannelFilters
 Use these settings to specify specific filters for transitioning from one set of audio channels to another set. A 6-2 sample which will be applied only if transitioning from a 6 channel source to a 2/stereo channel output is provided but any number of combinations can be defined here
@@ -156,6 +165,13 @@ Use these settings create an additional high-compatibility stereo audio stream f
 |ignored-dispositions|`csv`||Ignore streams with specific disposition flags, such as commentary|
 |unique-dispositions|`bool`|False|Only use one stream from source video per combination of dispositions per language|
 |attachment-codec|`csv`||Approved codecs for attachments. Useful for fonts included with source file|
+
+## Subtitle.Sorting
+See [sorting](https://github.com/mdhiggins/sickbeard_mp4_automator/wiki/Sorting) for valid sorting keys and modifiers
+|Key|Type|Default|Description|
+|---|---|---|---|
+|sorting|`csv`|language, d.comment, d.default.d, d.forced.d|List of language stream sorting keys|
+|codecs|`csv`||Custom list of codecs to be used for sorting with the `codecs` key|
 
 ## Subtitle.CleanIt
 |Key|Type|Default|Description|
