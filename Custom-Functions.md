@@ -34,7 +34,7 @@ Return value should be a `bool`. True if you want to block the stream from being
 
 ### Params for `skipStream` and `skipUA`
 
-* * **MediaProcessor** object `mp`
+* **MediaProcessor** object `mp`
 * **MediaStreamInfo** object `stream`
 * **MediaInfo** object `info`
 * **String** path to file `inputfile`
