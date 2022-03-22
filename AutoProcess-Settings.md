@@ -23,6 +23,7 @@ Copy and rename the sample to the config folder or a default config will be crea
 |output-format|`str`|mp4|Wrapped format corresponding to `-f` in FFmpeg|
 |output-extension|`str`|mp4|File extension for created media|
 |temp-extension|`str`||Temporary extension used while files are in process. Useful to prevent files from being scanned prematurely by outside software|
+|temp-output|`bool`|False|Use the `output-directory` as a temporary directory and restore files to the original location after processing, requires `output-directory to be set|
 |minimum-size|`int`|0|Minimum file size in megabytes. Use to ignore small sample files. Set to 0 for no minimum|
 |ignored-extensions|`csv`|nfo, ds_store|Extensions to ignore during directory scans. Can be used for formats like `avi` or trash files|
 |copy-to|`csv`*||Directories in which to make copies of final files, separated by `\|`|
