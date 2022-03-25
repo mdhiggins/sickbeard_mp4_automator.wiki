@@ -10,8 +10,7 @@ Valid sorting choices include:
 |channels|Sort by number of audio channels|
 |bitrate|Sort by bitrate|
 |d.*|Sort by disposition, `d.commment` for example would put commentary tracks at the end|
-|map|Sort based on the original stream mapping from your source video|
-|smamap|Custom sorting that sorts based on source map but respecting things like other sort options as well as `stream-codec-combinations` to keep streams that originated from the same source stream clustered together but still allow all other sorting|
+|map|Sort based on the original stream mapping from your source video but will respect `stream-codec-combinations` to keep streams that originated from the same source stream clustered together|
 
 All sorting options sort ascending by default. You can explicitly specify this by adding `.a` as the suffix or alternatively use `.d` for descending sorting for that particular option
 
