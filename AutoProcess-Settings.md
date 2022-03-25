@@ -123,10 +123,9 @@ Copy and rename the sample to the config folder or a default config will be crea
 See [sorting](https://github.com/mdhiggins/sickbeard_mp4_automator/wiki/Sorting) for valid sorting keys and modifiers
 |Key|Type|Default|Description|
 |---|---|---|---|
-|sorting|`csv`|language, channels.d, d.comment|List of language stream sorting keys|
-|default-sorting|`csv`|channels.d, d.comment|List of default stream selection sorting keys (if you don't want default stream to be the first stream)|
+|sorting|`csv`|language, channels.d, map, d.comment|List of language stream sorting keys|
+|default-sorting|`csv`|channels.d, map, d.comment|List of default stream selection sorting keys (if you don't want default stream to be the first stream)|
 |codecs|`csv`||Custom list of codecs to be used for sorting with the `codecs` key|
-|final-sort|`bool`|False|Perform an additional sort pass after addition of all extra tracks created by universal audio and copy original options, useful if you do not care about clustering streams from the same input source together|
 
 ## Audio.ChannelFilters
 Use these settings to specify specific filters for transitioning from one set of audio channels to another set. A 6-2 sample which will be applied only if transitioning from a 6 channel source to a 2/stereo channel output is provided but any number of combinations can be defined here
