@@ -1,5 +1,5 @@
 ### Python
-Python 3 preferred, though Python 2 should be compatible. Future updates are not being actively tested against Python 2.
+Python 3 preferred, Python 2 no longer supported officially
 - https://www.python.org/
 
 ### Install using requirements.txt `pip install -r <path>`
