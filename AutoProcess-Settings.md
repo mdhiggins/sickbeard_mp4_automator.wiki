@@ -14,7 +14,7 @@ Copy and rename the sample to the config folder or a default config will be crea
 |---|---|---|---|
 |ffmpeg|`str`|ffmpeg|Path to FFmpeg executable |
 |ffprobe|`str`|ffmpeg|Path to FFprobe executable |
-|threads|`int`|0|FFMpeg threads, corresponds to `threads` parameter|
+|threads|`int`|0|FFMpeg threads, corresponds to `threads` parameter, 0 for auto|
 |hwaccels|`csv`||Approved FFmpeg hardware accelerator encoders `hwaccels`. Ignored if they are unavailable in the build of FFmpeg being used, though other system compatibility checks are up to end user. Potential samples include `dxva2, cuvid, qsv, d3d11va, vaapi` though anything supported by FFmpeg is possible. Prioritized based on order specified. `ffmpeg -hwaccels` to see available options|
 |hwaccel-decoders|`csv`||Approved FFmpeg hardware decoders. Ignored if decoder isn't found in the build of FFmpeg it will not be used, you can view decoders with `ffmpeg -decoders`|
 |hwdevices|`dict`||Dictionary specifying hardware devices for various codecs, if not specified will fall back to FFmpeg defaults. CSV with key:value pairs. Case sensitive|
