@@ -11,6 +11,7 @@ Sample is located in `./setup/custom.py.sample`
 * `blockAudioCopy`
 * `skipStream`
 * `skipUA`
+* `streamTitle`
 
 ### Params for `validation`
 
@@ -40,3 +41,14 @@ Return value should be a `bool`. True if you want to block the stream from being
 * **String** path to file `inputfile`
 
 Return value should be a `bool`. True if you want to skip the source stream either entirely for `skipStream` or just for the purposes of creating a universal audio track for `skipUA`.
+
+### Params for `streamTitle`
+
+* **MediaProcessor** object `mp`
+* **MediaStreamInfo** object `stream`
+* **String** output codec `codec`
+* **Int** channels for audio streams `channels`
+* **Bool** subtitle is image based for subtitle streams `imageBased`
+* **String** path to external subtitle file is applicable `path`
+
+Return value should be a string which will be used as the new stream title or `None`. None will fall back toe the script default methods for determining stream title. If you want to set a blank title return an empty string `""`
