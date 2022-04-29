@@ -111,13 +111,13 @@ Copy and rename the sample to the config folder or a default config will be crea
 |sample-rates|`csv`||Approved audio sample rates, rates not on the approved list will be converted to the first rate on the list|
 |sample-format|`str`||Set a sample format. This is a basic value and will not force conversion when remuxing would otherwise be appropriate but can be applied to any stream conversion that would otherwise take place. Accepts values displayed on `ffmpeg -sample_fmts` not bit depth values|
 |copy-original|`bool`|False|Always include a copy of the original audio stream|
-|copy-original-before|`bool`|False|When copying an original stream, include this stream before the converted stream instead of after, will impact default audio track selection|
 |ignore-truehd|`csv`|mp4, m4v|Ignore trueHD audio streams for specific extensions (Not supported in MP4 containers). Leave blank to disable|
 |ignored-dispositions|`csv`||Ignore streams with specific disposition flags, such as commentary. Only valid FFMpeg dispositions values can be included here. See [disposition](https://ffmpeg.org/ffmpeg.html) section of documentation for potential values|
 |unique-dispositions|`bool`|False|Only use one stream from source video per combination of dispositions per language|
 |stream-codec-combinations|`csv`||CSV list of codec combinations that when found in the order specified will be analyzed to determine if they may represent different quality version of the same stream. Example would be `trudhd:ac3:aac, truehd:ac3, ac3:aac`. This will do is analyze the source audio for any combination of those 2 codecs in order, if any combinations are found, it then checks to see if those tracks have the same disposition and language (this should prevent things like commentary tracks from getting flagged inadvertently)|
 |prefer-more-channels|`bool`|True|_Deprecated, see sorting_|
 |default-more-channels|`bool`|True|_Deprecated, see sorting_|
+|copy-original-before|`bool`|False|_Deprecated, see sorting_|
 
 ## Audio.Sorting
 See [sorting](https://github.com/mdhiggins/sickbeard_mp4_automator/wiki/Sorting) for valid sorting keys and modifiers
@@ -141,10 +141,10 @@ Use these settings create an additional high-compatibility stereo audio stream f
 |channel-bitrate|`int`|128|Bitrate of universal audio stream per channel. Multiple by number of channels to get stream bitrate. Use 0 to attempt to guess based on source bitrate|
 |variable-bitrate|`int`|0|Set a variable bitrate / quality profile if supported by your audio codec, range and value is codec dependent|
 |first-stream-only|`bool`|False|Only create a universal audio stream for the first audio stream encountered|
-|move-after|`bool`|False|Move universal audio stream after the source stream|
 |profile|`str`||FFmpeg audio profile|
 |filter|`str`||FFmpeg audio filter|
 |force-filter|`bool`|False|Always apply filter and never copy the stream|
+|move-after|`bool`|False|_Deprecated, see sorting_|
 
 ## Subtitle
 |Key|Type|Default|Description|
