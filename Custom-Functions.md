@@ -46,11 +46,8 @@ Return value should be a `bool`. True if you want to skip the source stream eith
 
 * **MediaProcessor** object `mp`
 * **MediaStreamInfo** object `stream`
-* **String** output codec `codec`
-* **Int** channels for audio stream `channels`
+* **Dict** object containing target options for output `options`
 * **Bool** subtitle is image based for subtitle stream `imageBased`
 * **String** path to external subtitle file is applicable `path`
-* **Int** width of video for video stream `width`
-* **Int** height of video for video stream `height`
 
 Return value should be a string which will be used as the new stream title or `None`. None will fall back toe the script default methods for determining stream title. If you want to set a blank title return an empty string `""`
