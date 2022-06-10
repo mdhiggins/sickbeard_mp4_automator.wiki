@@ -50,4 +50,4 @@ Return value should be a `bool`. True if you want to skip the source stream eith
 * **Bool** subtitle is image based for subtitle stream `imageBased`
 * **String** path to external subtitle file is applicable `path`
 
-Return value should be a string which will be used as the new stream title or `None`. None will fall back toe the script default methods for determining stream title. If you want to set a blank title return an empty string `""`
+Return value should be a string which will be used as the new stream title or `None`. None will fall back to the script default methods for determining stream title. If you want to set a blank title return an empty string `""`
