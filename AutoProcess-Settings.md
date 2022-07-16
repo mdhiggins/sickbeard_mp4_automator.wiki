@@ -137,7 +137,7 @@ Use these settings to specify specific filters for transitioning from one set of
 Use these settings create an additional high-compatibility stereo audio stream from more complex audio streams
 |Key|Type|Default|Description|
 |---|---|---|---|
-|codec|`csv`|ac3|Approved audio codecs. Codecs not on this list are converted to the first codec on the list. Leave blank to disable universal audio|
+|codec|`csv`|aac|Approved audio codecs. Codecs not on this list are converted to the first codec on the list. Leave blank to disable universal audio|
 |channel-bitrate|`int`|128|Bitrate of universal audio stream per channel. Multiple by number of channels to get stream bitrate. Use 0 to attempt to guess based on source bitrate|
 |variable-bitrate|`int`|0|Set a variable bitrate / quality profile if supported by your audio codec, range and value is codec dependent|
 |first-stream-only|`bool`|False|Only create a universal audio stream for the first audio stream encountered|
