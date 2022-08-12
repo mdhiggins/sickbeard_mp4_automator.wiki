@@ -23,7 +23,7 @@ Return value should be a `bool`. True is file should be considered valid, false 
 
 #### Tip
 
-The validation method can also be used to intercept the script settings object and make changes to your settings based on conditionals. The `mp.settings` object is an instead of `ReadSettings` and will be passed on when the generateOptions method is called so changes you make here will carry through. This is a good option if you have complex conditions where you'll want to use alternate settings. You could in theory here create a whole new ReadSettings instance with an alternate autoProcess.ini file if desired
+The validation method can also be used to intercept the script settings object and make changes to your settings based on conditionals. The `mp.settings` object is an instance of `ReadSettings` and will be passed on when the generateOptions method is called so changes you make here will carry through. This is a good option if you have complex conditions where you'll want to use alternate settings. You could in theory here create a whole new ReadSettings instance with an alternate autoProcess.ini file if desired
 
 ### Params for `blockVideoCopy` and `blockAudioCopy`
 
