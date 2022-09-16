@@ -18,6 +18,7 @@ Sample is located in `./setup/custom.py.sample`
 * **MediaProcessor** object `mp`
 * **MediaInfo** object `info`
 * **String** path to file `inputfile`
+* **Metadata** metadata object `tagdata`
 
 Return value should be a `bool`. True is file should be considered valid, false to reject. File still may be rejected if it fails other checks in the analysis
 
@@ -39,6 +40,7 @@ Return value should be a `bool`. True if you want to block the stream from being
 * **MediaStreamInfo** object `stream`
 * **MediaInfo** object `info`
 * **String** path to file `inputfile`
+* **Metadata** metadata object `tagdata`
 
 Return value should be a `bool`. True if you want to skip the source stream either entirely for `skipStream` or just for the purposes of creating a universal audio track for `skipUA`.
 
