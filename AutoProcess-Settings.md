@@ -98,6 +98,7 @@ Copy and rename the sample to the config folder or a default config will be crea
 |codec|`csv`|ac3|Approved audio codecs. Codecs not on this list are converted to the first codec on the list|
 |languages|`csv`||Approved audio stream languages. Languages not on this list will not be used. Leave blank to approve all languages|
 |default-language|`str`||If audio stream language is undefined, assumed this language|
+|include-original-language|`bool`|True|Query TMDB for original content audio language and include in list of approved languages dynamically|
 |first-stream-of-language|`bool`|False|Only include the first occurrence of an audio stream of language|
 |channel-bitrate|`int`|128|Bitrate of audio stream per channel. Multiple by number of channels to get stream bitrate. Use 0 to attempt to guess based on source bitrate|
 |variable-bitrate|`int`|0|Set a variable bitrate / quality profile if supported by your audio codec, range and value is codec dependent|
