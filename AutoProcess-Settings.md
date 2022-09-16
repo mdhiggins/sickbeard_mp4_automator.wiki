@@ -99,7 +99,6 @@ Copy and rename the sample to the config folder or a default config will be crea
 |languages|`csv`||Approved audio stream languages. Languages not on this list will not be used. Leave blank to approve all languages|
 |default-language|`str`||If audio stream language is undefined, assumed this language|
 |first-stream-of-language|`bool`|False|Only include the first occurrence of an audio stream of language|
-|allow-language-relax|`bool`|True|If not valid audio languages are found, relax and include any languages|
 |channel-bitrate|`int`|128|Bitrate of audio stream per channel. Multiple by number of channels to get stream bitrate. Use 0 to attempt to guess based on source bitrate|
 |variable-bitrate|`int`|0|Set a variable bitrate / quality profile if supported by your audio codec, range and value is codec dependent|
 |max-bitrate|`int`|0|Maximum audio stream bitrate regardless of channels. 0 for no limit|
