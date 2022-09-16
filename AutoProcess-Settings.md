@@ -181,12 +181,18 @@ See [sorting](https://github.com/mdhiggins/sickbeard_mp4_automator/wiki/Sorting)
 
 See documentation [here](https://github.com/ratoaq2/cleanit) for available tags and configuration file format.
 
+## Subtitle.FFSubsync
+|Key|Type|Default|Description|
+|---|---|---|---|
+|enabled|`bool`|False|Enable FFSubSync|
+
 ## Subtitle.Subliminal
 |Key|Type|Default|Description|
 |---|---|---|---|
 |download-subs|`bool`|False|Attempt to download subtitles of your specified languages automatically using subliminal|
-|download-hearing-impaired-subs|`bool`|False|Download hearing impaired subtitles using subliminal|
-|download-providers|`csv`|Subliminal providers, leave blank to use default providers|
+|download-forced-subs|`bool`|False|Attempt to download forced subtitles of your specified languages automatically using subliminal|
+|include-hearing-impaired-subs|`bool`|False|Include hearing impaired subtitles in pool using subliminal (not applicable to forced subtitles)|
+|providers|`csv`|Subliminal providers, leave blank to use default providers|
 
 ## Subtitle.Subliminal.Auth
 Optional section to specify account information for subliminal subtitle providers. Keys are dynamic and should be the subtitle provider name as defined by subliminal and your `download-providers` options
