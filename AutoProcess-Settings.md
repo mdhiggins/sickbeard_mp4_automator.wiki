@@ -152,6 +152,7 @@ Use these settings create an additional high-compatibility stereo audio stream f
 |codec-image-based|`csv`||Approved image-based subtitle codecs. Codecs not on this list are converted to the first codec on the list|
 |languages|`csv`||Approved subtitle stream languages. Languages not on this list will not be used. Leave blank to approve all languages|
 |default-language|`str`||If subtitle stream language is undefined, assumed this language|
+|force-default|`bool`|True|If subtitle default language is specified and source file does not have a default subtitle, try to set one based on the default language|
 |first-stream-of-language|`bool`|False|Only include the first occurrence of a subtitle stream of language|
 |encoding|`str`||Subtitle encoding format|
 |burn-subtitles|`bool`||Burns subtitles onto video stream. Text-based codecs only|
