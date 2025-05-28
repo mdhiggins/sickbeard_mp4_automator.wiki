@@ -109,6 +109,7 @@ Copy and rename the sample to the config folder or a default config will be crea
 |force-filter|`bool`|False|Always apply filter and never copy the stream|
 |sample-rates|`csv`||Approved audio sample rates, rates not on the approved list will be converted to the first rate on the list|
 |sample-format|`str`||Set a sample format. This is a basic value and will not force conversion when remuxing would otherwise be appropriate but can be applied to any stream conversion that would otherwise take place. Accepts values displayed on `ffmpeg -sample_fmts` not bit depth values|
+|atmos-force-copy|`bool`|False|Forces copying an audio stream if Atmos data is detected to preserve this metadata|
 |copy-original|`bool`|False|Always include a copy of the original audio stream|
 |ignore-truehd|`csv`|mp4, m4v|Ignore trueHD audio streams for specific extensions (Not supported in MP4 containers). Leave blank to disable|
 |ignored-dispositions|`csv`||Ignore streams with specific disposition flags, such as commentary. Only valid FFMpeg dispositions values can be included here. See [disposition](https://ffmpeg.org/ffmpeg.html) section of documentation for potential values|
