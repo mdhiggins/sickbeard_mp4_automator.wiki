@@ -260,7 +260,7 @@ Optional section to specify account information for subliminal subtitle provider
 |sickrage-category|`str`|sickrage|Category that will be passed back to Sickrage|
 |sonarr-category|`str`|sonarr|Category that will be passed back to Sonarr|
 |radarr-category|`str`|radarr|Category that will be passed back to Radarr|
-|bypass-category|`str`|bypass|Category that will not be passed back but can still be converted|
+|bypass-category|`csv`|bypass|Categories that will not be passed back but can still be converted|
 |output-directory|`str`||Custom output directory for SAB|
 |path-mapping|`dict`||Custom path mapping option for virtual environments. Translates local paths prior to passing the directory to the API. Use = to link together with left side as the local path and right side as the remote path. Example `C:\Downloads=D:\Media\Import`
 
@@ -272,7 +272,7 @@ Optional section to specify account information for subliminal subtitle provider
 |sickrage-label|`str`|sickrage|Label that will be passed back to Sickrage|
 |sonarr-label|`str`|sonarr|Label that will be passed back to Sonarr|
 |radarr-label|`str`|radarr|Label that will be passed back to Radarr|
-|bypass-label|`str`|bypass|Label that will not be passed back but can still be converted|
+|bypass-labels|`csv`|bypass|Label that will not be passed back but can still be converted|
 |output-directory|`str`||Custom output directory for Deluge|
 |host|`str`|localhost|Host|
 |port|`int`|58846|Port. Note the daemon port is different from the WebUI port (8112) and can be viewed from the connection manager of the WebUI|
@@ -291,7 +291,7 @@ Optional section to specify account information for subliminal subtitle provider
 |sickrage-label|`str`|sickrage|Label that will be passed back to Sickrage|
 |sonarr-label|`str`|sonarr|Label that will be passed back to Sonarr|
 |radarr-label|`str`|radarr|Label that will be passed back to Radarr|
-|bypass-label|`str`|bypass|Label that will not be passed back but can still be converted|
+|bypass-label|`csv`|bypass|Labels that will not be passed back but can still be converted|
 |output-directory|`str`||Custom output directory for Deluge|
 |host|`str`|localhost|Host|
 |port|`int`|8080|Port|
@@ -311,7 +311,7 @@ Optional section to specify account information for subliminal subtitle provider
 |sickrage-label|`str`|sickrage|Label that will be passed back to Sickrage|
 |sonarr-label|`str`|sonarr|Label that will be passed back to Sonarr|
 |radarr-label|`str`|radarr|Label that will be passed back to Radarr|
-|bypass-label|`str`|bypass|Label that will not be passed back but can still be converted|
+|bypass-label|`csv`|bypass|Labels that will not be passed back but can still be converted|
 |output-directory|`str`||Custom output directory for Deluge|
 |host|`str`|localhost|Host|
 |port|`int`|58846|Port|
