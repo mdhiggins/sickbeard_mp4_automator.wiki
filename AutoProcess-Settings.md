@@ -166,6 +166,8 @@ Use these settings create an additional high-compatibility stereo audio stream f
 |ignored-dispositions|`csv`||Ignore streams with specific disposition flags, such as commentary|
 |unique-dispositions|`bool`|False|Only use one stream from source video per combination of dispositions per language|
 |attachment-codec|`csv`||Approved codecs for attachments. Useful for fonts included with source file|
+|remove-bitstream-subs|`bool`|False|Remove any bitstream subs from the source material|
+|fix-sub-duration|`bool`|True|Applies the -fix_sub_duration FFMPEG parameter if any subtitle tracks are present|
 
 ## Subtitle.Sorting
 See [sorting](https://github.com/mdhiggins/sickbeard_mp4_automator/wiki/Sorting) for valid sorting keys and modifiers
